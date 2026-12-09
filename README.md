@@ -142,9 +142,10 @@ results statistically, not exactly.
 
 ## Citation
 
-This repository is archived on Zenodo. The badge above points to the concept DOI
-(doi:[10.5281/zenodo.24989958](https://doi.org/10.5281/zenodo.24989958)), which always resolves to the latest version;
-each release has its own version DOI, listed on that Zenodo page. v1.1.0 adds the Supplemental Materials as a single
+This repository is archived on Zenodo. The version cited in the manuscript is **v1.1.0**
+(doi:[10.5281/zenodo.25013875](https://doi.org/10.5281/zenodo.25013875)); the badge above points to the concept DOI
+(doi:[10.5281/zenodo.24989958](https://doi.org/10.5281/zenodo.24989958)), which always resolves to the latest version.
+v1.1.0 adds the Supplemental Materials as a single
 document (`Supplemental_Materials.pdf`); code, configurations, and result tables are unchanged from v1.0.0
 (doi:[10.5281/zenodo.24989959](https://doi.org/10.5281/zenodo.24989959)).
 See `CITATION.cff`. Please also cite CAMELS-PE: the dataset (Llauca et al., 2026, version 2.0,

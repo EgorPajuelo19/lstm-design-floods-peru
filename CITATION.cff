@@ -19,12 +19,15 @@ keywords:
   - donor transfer
   - CAMELS-PE
   - Peru
-# Concept DOI (all versions). The version cited in the manuscript is v1.1.0, doi:10.5281/zenodo.25013875.
+# Concept DOI (all versions). The version cited in the manuscript is v1.2.0, doi:10.5281/zenodo.25015557.
 doi: "10.5281/zenodo.24989958"
 identifiers:
   - type: doi
+    value: "10.5281/zenodo.25015557"
+    description: "Version 1.2.0, cited in the manuscript (Table S3; tables at >=10 pt)"
+  - type: doi
     value: "10.5281/zenodo.25013875"
-    description: "Version 1.1.0, cited in the manuscript (adds Supplemental_Materials.pdf)"
+    description: "Version 1.1.0 (adds Supplemental_Materials.pdf)"
   - type: doi
     value: "10.5281/zenodo.24989959"
     description: "Version 1.0.0"

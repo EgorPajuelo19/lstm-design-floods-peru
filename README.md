@@ -142,10 +142,10 @@ results statistically, not exactly.
 
 ## Citation
 
-This repository is archived on Zenodo. The version cited in the manuscript is **v1.1.0**
-(doi:[10.5281/zenodo.25013875](https://doi.org/10.5281/zenodo.25013875)); the badge above points to the concept DOI
+This repository is archived on Zenodo. The version cited in the manuscript is **v1.2.0**
+(doi:[10.5281/zenodo.25015557](https://doi.org/10.5281/zenodo.25015557)); the badge above points to the concept DOI
 (doi:[10.5281/zenodo.24989958](https://doi.org/10.5281/zenodo.24989958)), which always resolves to the latest version.
-v1.1.0 adds the Supplemental Materials as a single
+v1.1.0 (doi:[10.5281/zenodo.25013875](https://doi.org/10.5281/zenodo.25013875)) adds the Supplemental Materials as a single
 document (`Supplemental_Materials.pdf`); code, configurations, and result tables are unchanged from v1.0.0
 (doi:[10.5281/zenodo.24989959](https://doi.org/10.5281/zenodo.24989959)).
 v1.2.0: Table 3 moved to the Supplemental Materials as Table S3; tables at ≥10 pt. The manuscript figures were

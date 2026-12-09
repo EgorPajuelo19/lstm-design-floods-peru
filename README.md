@@ -44,7 +44,8 @@ coastal El Niño) and 2022–2023 (2023 Cyclone Yaku) in any basin and evaluates
 | `data/processed/` | Lists of training basins (104) and frequency basins. |
 | `results/tables/` | All result tables (CSV) used in the manuscript. `manuscript/` holds the CSV behind Table 1 (`Table1a_data_summary.csv`), Table 2 (`Table3_main_results_holm.csv`), and Tables S1–S2 (`Table1b_static_attributes.csv`, `Table2_model_configuration.csv`); Table 3 (spatiotemporal validation) is built from `08_temporal_holm.csv`. |
 | `results/verification/` | Automatic leakage check of the 15 temporal runs (no streamflow target of the held-out years was used). |
-| `results/figures/supplementary/` | Figs. S1–S8 (PDF and PNG). |
+| `Supplemental_Materials.pdf` | Supplemental Materials of the manuscript as a single document: title page, Figs. S1–S8 with their captions, and Tables S1–S2 (added in v1.1.0). |
+| `results/figures/supplementary/` | Figs. S1–S8 as separate files (PDF and PNG). |
 | `notebooks/` | Exploration and basin selection (`01_exploracion.ipynb`); Colab training (`02_entrenamiento_colab.ipynb`). Outputs were cleared. |
 | `cloud/` | Scripts used to train E1 and E2 on a cloud GPU (RunPod). |
 | `PROJECT_NOTES.md` | Design decisions referenced in the code (preregistered rules, test families, hardware). |
@@ -136,9 +137,11 @@ results statistically, not exactly.
 
 ## Citation
 
-This repository is archived on Zenodo. The version cited in the manuscript is **v1.0.0**
-(doi:[10.5281/zenodo.24989959](https://doi.org/10.5281/zenodo.24989959)); the badge above points to the concept DOI
-(doi:[10.5281/zenodo.24989958](https://doi.org/10.5281/zenodo.24989958)), which always resolves to the latest version.
+This repository is archived on Zenodo. The badge above points to the concept DOI
+(doi:[10.5281/zenodo.24989958](https://doi.org/10.5281/zenodo.24989958)), which always resolves to the latest version;
+each release has its own version DOI, listed on that Zenodo page. v1.1.0 adds the Supplemental Materials as a single
+document (`Supplemental_Materials.pdf`); code, configurations, and result tables are unchanged from v1.0.0
+(doi:[10.5281/zenodo.24989959](https://doi.org/10.5281/zenodo.24989959)).
 See `CITATION.cff`. Please also cite CAMELS-PE: the dataset (Llauca et al., 2026, version 2.0,
 doi:[10.5281/zenodo.23890227](https://doi.org/10.5281/zenodo.23890227)) and its description (Llauca et al., 2026,
 Earth System Science Data Discussions, doi:[10.5194/essd-2026-386](https://doi.org/10.5194/essd-2026-386)).

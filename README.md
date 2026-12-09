@@ -44,8 +44,8 @@ coastal El Niño) and 2022–2023 (2023 Cyclone Yaku) in any basin and evaluates
 | `data/processed/` | Lists of training basins (104) and frequency basins. |
 | `results/tables/` | All result tables (CSV) used in the manuscript. `manuscript/` holds the CSV behind Table 1 (`Table1a_data_summary.csv`), Table 2 (`Table3_main_results_holm.csv`), and Tables S1–S2 (`Table1b_static_attributes.csv`, `Table2_model_configuration.csv`); Table 3 (spatiotemporal validation) is built from `08_temporal_holm.csv`. |
 | `results/verification/` | Automatic leakage check of the 15 temporal runs (no streamflow target of the held-out years was used). |
-| `Supplemental_Materials.pdf` | Supplemental Materials of the manuscript as a single document: title page, Figs. S1–S8 with their captions, and Tables S1–S2 (added in v1.1.0). |
-| `results/figures/supplementary/` | Figs. S1–S8 as separate files (PDF and PNG). |
+| `Supplemental_Materials.pdf` | Supplemental Materials of the manuscript as a single document: title page, Figs. S1–S9 with their captions, and Tables S1–S2 (added in v1.1.0). |
+| `results/figures/supplementary/` | Figs. S1–S9 as separate files (PDF and PNG). |
 | `notebooks/` | Exploration and basin selection (`01_exploracion.ipynb`); Colab training (`02_entrenamiento_colab.ipynb`). Outputs were cleared. |
 | `cloud/` | Scripts used to train E1 and E2 on a cloud GPU (RunPod). |
 | `PROJECT_NOTES.md` | Design decisions referenced in the code (preregistered rules, test families, hardware). |
@@ -119,15 +119,20 @@ observed); it is an input of `src/fase4_temporal.py`.
 
 | Manuscript | File / script |
 |---|---|
-| Figs. 1–4 | `src/figuras_manuscrito.py` (`fig1_area_estudio`, `fig2_esquema`, `fig4_cdf_kge`, `fig5_q100`) |
-| Figs. 5–6 | `src/fase7_interpretacion.py` (`figura_atributos`, `figura_hidrogramas`), called from `src/figuras_manuscrito.py` |
-| Fig. S1 | `FigS1_flow_sim_alpha_beta` — `src/figuras_manuscrito.py` (`figS1_flow_sim`) |
-| Fig. S2 | `FigS2_sensitivity_record_length` — `src/figuras_manuscrito.py` (`figS2_sensibilidad`) |
-| Fig. S3 | `FigS3_expl_e2_high_quantiles` (exploratory) — `src/figuras_manuscrito.py` (`figS3_cuantiles`) |
-| Fig. S4 | `FigS4_maps_kge_q100` — `src/fase7_interpretacion.py` (`figura_mapas`) |
-| Fig. S5 | `FigS5_q100_e2_mean_qcv` — `src/figuras_manuscrito.py` (`figS5_q100_resto`) |
-| Fig. S6 | `FigS6_data_availability` — `src/figuras_manuscrito.py` (`fig3_disponibilidad`) |
-| Figs. S7–S8 | `FigS7_temporal_hydrographs`, `FigS8_temporal_peak_error` — `src/fase4_temporal.py` |
+| Fig. 1 | `src/figuras_manuscrito.py` (`fig1_area_estudio`) |
+| Figs. 2–3 | `src/figuras_manuscrito.py` (`fig4_cdf_kge`, `fig5_q100`) |
+| Figs. 4–5 | `src/fase7_interpretacion.py` (`figura_atributos`, `figura_hidrogramas`), called from `src/figuras_manuscrito.py` |
+| Fig. S1 | `FigS1_data_availability` — `src/figuras_manuscrito.py` (`fig3_disponibilidad`) |
+| Fig. S2 | `FigS2_flow_sim_alpha_beta` — `src/figuras_manuscrito.py` (`figS1_flow_sim`) |
+| Fig. S3 | `FigS3_workflow` — `src/figuras_manuscrito.py` (`fig2_esquema`) |
+| Fig. S4 | `FigS4_sensitivity_record_length` — `src/figuras_manuscrito.py` (`figS2_sensibilidad`) |
+| Figs. S5–S6 | `FigS5_temporal_hydrographs`, `FigS6_temporal_peak_error` — `src/fase4_temporal.py` |
+| Fig. S7 | `FigS7_maps_kge_q100` — `src/fase7_interpretacion.py` (`figura_mapas`) |
+| Fig. S8 | `FigS8_expl_e2_high_quantiles` (exploratory) — `src/figuras_manuscrito.py` (`figS3_cuantiles`) |
+| Fig. S9 | `FigS9_q100_e2_mean_qcv` — `src/figuras_manuscrito.py` (`figS5_q100_resto`) |
+
+Supplementary figures are numbered by first citation in the manuscript; the function names in `src/` keep the
+numbering of the first draft.
 
 ## Hardware note
 

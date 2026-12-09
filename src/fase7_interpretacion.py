@@ -266,8 +266,8 @@ def _base_mapa(ax, peru, paises, vertientes):
     ax.set_ylim(-18.6, 0.3)
     ax.set_aspect("equal")
     ax.tick_params(labelsize=7.5)
-    ax.set_xlabel("Longitude (°)")
-    ax.set_ylabel("Latitude (°)")
+    ax.set_xlabel("Longitude (°)", fontsize=8)
+    ax.set_ylabel("Latitude (°)", fontsize=8)
 
 
 def figura_mapas(obj, carpeta=FIGURAS, nombre="07_fase7_mapas_kge_q100"):
@@ -359,7 +359,7 @@ def figura_hidrogramas(obj, obs, hid, cuencas_frec, nombres, carpeta=FIGURAS, no
         ke = obj.loc[g, "KGE_E2median"]
         titulo = f"{et}: {nombres.get(g, g)} ({g}, {obj.loc[g, 'region']}) — daily KGE baseline {kb:.2f}, E2 median {ke:.2f}"
         ax.set_title(titulo, loc="left", fontsize=8)
-        ax.set_ylabel("Q (mm d$^{-1}$)")
+        ax.set_ylabel("Q (mm/d)")   # sin superíndice: ASCE pide texto >= 6 pt al tamaño de impresión
         ax.set_xlim(ini, fin)
         ax.grid(alpha=0.3, lw=0.4)
         info.append({"panel": et, "basin": g, "name": nombres.get(g, g), "region": obj.loc[g, "region"],

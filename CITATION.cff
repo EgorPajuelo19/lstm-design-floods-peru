@@ -7,7 +7,7 @@ authors:
     given-names: "Egor Lelis"
     affiliation: "School of Civil Engineering, Universidad Nacional de Barranca, Peru"
     orcid: "https://orcid.org/0009-0007-1975-4848"
-version: "1.1.0"
+version: "1.2.0"
 date-released: "2026-12-09"
 license: MIT
 keywords:

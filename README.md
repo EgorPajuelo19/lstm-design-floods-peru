@@ -42,9 +42,9 @@ coastal El Niño) and 2022–2023 (2023 Cyclone Yaku) in any basin and evaluates
 | `src/` | Python modules (data preparation, training, evaluation, frequency analysis, statistics, figures). Comments are in Spanish. |
 | `configs/` | NeuralHydrology templates: `base_lstm.yml` (baseline LSTM), `e1_nsepeak.yml` (E1), `e2_cmal.yml` and `e2_cmal_nan.yml` (E2), `base_temporal.yml` (spatiotemporal validation); `folds/` with the spatial folds; `runs/` with the input YAML of each run; `runs_executed/` with the exact `config.yml` saved by NeuralHydrology for each of the 60 runs used in the manuscript (baseline, E1, E2, and temporal; 5 folds × 3 seeds each). |
 | `data/processed/` | Lists of training basins (104) and frequency basins. |
-| `results/tables/` | All result tables (CSV) used in the manuscript. `manuscript/` holds the CSV behind Table 1 (`Table1a_data_summary.csv`), Table 2 (`Table3_main_results_holm.csv`), and Tables S1–S2 (`Table1b_static_attributes.csv`, `Table2_model_configuration.csv`); Table 3 (spatiotemporal validation) is built from `08_temporal_holm.csv`. |
+| `results/tables/` | All result tables (CSV) used in the manuscript. `manuscript/` holds the CSV behind Table 1 (`Table1a_data_summary.csv`) and Tables S1–S3 (`Table1b_static_attributes.csv`, `Table2_model_configuration.csv`, `Table3_main_results_holm.csv`); Table 2 (spatiotemporal validation) is built from `08_temporal_holm.csv`. File names keep the numbering of the first draft. |
 | `results/verification/` | Automatic leakage check of the 15 temporal runs (no streamflow target of the held-out years was used). |
-| `Supplemental_Materials.pdf` | Supplemental Materials of the manuscript as a single document: title page, Figs. S1–S9 with their captions, and Tables S1–S2 (added in v1.1.0). |
+| `Supplemental_Materials.pdf` | Supplemental Materials of the manuscript as a single document: title page, Figs. S1–S9 with their captions, and Tables S1–S3 (added in v1.1.0; Table S3 since v1.2.0). |
 | `results/figures/supplementary/` | Figs. S1–S9 as separate files (PDF and PNG). |
 | `notebooks/` | Exploration and basin selection (`01_exploracion.ipynb`); Colab training (`02_entrenamiento_colab.ipynb`). Outputs were cleared. |
 | `cloud/` | Scripts used to train E1 and E2 on a cloud GPU (RunPod). |
@@ -148,6 +148,9 @@ This repository is archived on Zenodo. The version cited in the manuscript is **
 v1.1.0 adds the Supplemental Materials as a single
 document (`Supplemental_Materials.pdf`); code, configurations, and result tables are unchanged from v1.0.0
 (doi:[10.5281/zenodo.24989959](https://doi.org/10.5281/zenodo.24989959)).
+v1.2.0: Table 3 moved to the Supplemental Materials as Table S3; tables at ≥10 pt. The manuscript figures were
+reformatted to the ASCE minimum text size (plain tick labels and slash units; formatting only, same data), so
+`src/estilo.py`, `src/figuras_manuscrito.py`, and `src/fase7_interpretacion.py` changed accordingly.
 See `CITATION.cff`. Please also cite CAMELS-PE: the dataset (Llauca et al., 2026, version 2.0,
 doi:[10.5281/zenodo.23890227](https://doi.org/10.5281/zenodo.23890227)) and its description (Llauca et al., 2026,
 Earth System Science Data Discussions, doi:[10.5194/essd-2026-386](https://doi.org/10.5194/essd-2026-386)).

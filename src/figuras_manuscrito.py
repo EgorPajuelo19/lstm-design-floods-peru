@@ -275,16 +275,19 @@ def fig5_q100(metodos=None, nombre="Fig05_q100_model_vs_obs", supl=False):
             ax.grid(alpha=0.25, which="major", lw=0.4)
             ax.set_xticks([1e1, 1e2, 1e3, 1e4])
             ax.set_yticks([1e1, 1e2, 1e3, 1e4])
+            # números normales en vez de 10^n: los exponentes saldrían a < 6 pt al tamaño de impresión (ASCE)
+            ax.set_xticklabels(["10", "", "1,000", ""])   # en x, década sí y década no: "1,000" y "10,000" se tocaban
+            ax.set_yticklabels(["10", "100", "1,000", "10,000"])
             ax.minorticks_off()
             if i == 0:
                 ax.set_title(TITULO_PANEL.get(m, ETIQUETA.get(m, m)), fontsize=8, fontweight="bold")
                 ax.plot([0.02, 0.12], [1.04, 1.04], transform=ax.transAxes, color=estilo.COLOR_METODO.get(m, "k"),
                         lw=3, clip_on=False, solid_capstyle="butt")
             if i == 1:
-                ax.set_xlabel("Observed Q100 (m³ s$^{-1}$)")
+                ax.set_xlabel("Observed Q100 (m³/s)")
         ejes[0, j].tick_params(labelbottom=False)
-    ejes[0, 0].set_ylabel("Uncorrected\nmodel Q100 (m³ s$^{-1}$)")
-    ejes[1, 0].set_ylabel("Corrected (CV)\nmodel Q100 (m³ s$^{-1}$)")
+    ejes[0, 0].set_ylabel("Uncorrected\nmodel Q100 (m³/s)")
+    ejes[1, 0].set_ylabel("Corrected (CV)\nmodel Q100 (m³/s)")
     h, l = ejes[0, 0].get_legend_handles_labels()
     h += [Line2D([], [], color="k", lw=0.6), Line2D([], [], color="0.55", lw=0.5, ls=":"),
           Line2D([], [], color="0.8", lw=1.5)]

@@ -68,7 +68,8 @@ def aplicar():
 def guardar(fig, carpeta, nombre):
     """Guarda <nombre>.pdf (vectorial) y <nombre>.png (600 dpi)."""
     carpeta.mkdir(parents=True, exist_ok=True)
-    fig.savefig(carpeta / f"{nombre}.pdf")
+    # dpi=600 solo afecta a las partes en mapa de bits del PDF (imshow, barras de color): ASCE pide >= 300 dpi
+    fig.savefig(carpeta / f"{nombre}.pdf", dpi=600)
     fig.savefig(carpeta / f"{nombre}.png", dpi=600)
     plt.close(fig)
 

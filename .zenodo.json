@@ -1,7 +1,7 @@
 {
   "upload_type": "software",
   "title": "Code, configurations, and results for: Does Daily Skill Translate into Design Floods? A Leakage-Free Evaluation of Regional LSTM Networks against Donor Transfer in Ungauged Basins of Peru",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "creators": [
     {
       "name": "Pajuelo Solis, Egor Lelis",
@@ -9,7 +9,7 @@
       "orcid": "0009-0007-1975-4848"
     }
   ],
-  "description": "<p>Code (Python, NeuralHydrology), configuration files, result tables, and the Supplemental Materials (Figs. S1–S9 and Tables S1–S2, also as a single document, Supplemental_Materials.pdf) for the manuscript <em>Does Daily Skill Translate into Design Floods? A Leakage-Free Evaluation of Regional LSTM Networks against Donor Transfer in Ungauged Basins of Peru</em>, prepared for the Journal of Hydrologic Engineering (ASCE).</p><p>A regional LSTM trained on CAMELS-PE v2.0 is evaluated in 95 ungauged Peruvian basins with a spatial cross-validation in which no test basin shares drainage area with a training basin, and compared with donor transfer (nearest and most similar donor) for daily streamflow and the 100-year flood, before and after a cross-validated regional correction factor, with Holm-adjusted paired tests. A spatiotemporal validation withholds the hydrological years 2016–2017 and 2022–2023 from training. The raw CAMELS-PE data, trained model weights, and daily predictions are not included.</p>",
+  "description": "<p>Code (Python, NeuralHydrology), configuration files, result tables, and the Supplemental Materials (Figs. S1–S9 and Tables S1–S3, also as a single document, Supplemental_Materials.pdf) for the manuscript <em>Does Daily Skill Translate into Design Floods? A Leakage-Free Evaluation of Regional LSTM Networks against Donor Transfer in Ungauged Basins of Peru</em>, prepared for the Journal of Hydrologic Engineering (ASCE).</p><p>A regional LSTM trained on CAMELS-PE v2.0 is evaluated in 95 ungauged Peruvian basins with a spatial cross-validation in which no test basin shares drainage area with a training basin, and compared with donor transfer (nearest and most similar donor) for daily streamflow and the 100-year flood, before and after a cross-validated regional correction factor, with Holm-adjusted paired tests. A spatiotemporal validation withholds the hydrological years 2016–2017 and 2022–2023 from training. The raw CAMELS-PE data, trained model weights, and daily predictions are not included.</p>",
   "license": "mit",
   "access_right": "open",
   "language": "eng",

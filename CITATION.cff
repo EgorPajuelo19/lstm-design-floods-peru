@@ -18,7 +18,8 @@ keywords:
   - donor transfer
   - CAMELS-PE
   - Peru
-# doi: "10.5281/zenodo.XXXXXXX"   # add the Zenodo DOI of version 1.0.0 after the first release
+# Concept DOI (all versions). The version cited in the manuscript, v1.0.0, is doi:10.5281/zenodo.24989959.
+doi: "10.5281/zenodo.24989958"
 references:
   - type: dataset
     title: "CAMELS-PE: Catchment Attributes and Meteorology for Large-sample Studies in Peru"

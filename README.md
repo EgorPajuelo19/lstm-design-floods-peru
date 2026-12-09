@@ -1,5 +1,7 @@
 # Regional LSTM vs. donor transfer for design floods in ungauged Peruvian basins
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24989958.svg)](https://doi.org/10.5281/zenodo.24989958)
+
 Code, configuration files, result tables, and supplemental figures for the manuscript
 
 > Pajuelo Solis, E. L. *Does Daily Skill Translate into Design Floods? A Leakage-Free Evaluation of Regional LSTM
@@ -134,6 +136,9 @@ results statistically, not exactly.
 
 ## Citation
 
+This repository is archived on Zenodo. The version cited in the manuscript is **v1.0.0**
+(doi:[10.5281/zenodo.24989959](https://doi.org/10.5281/zenodo.24989959)); the badge above points to the concept DOI
+(doi:[10.5281/zenodo.24989958](https://doi.org/10.5281/zenodo.24989958)), which always resolves to the latest version.
 See `CITATION.cff`. Please also cite CAMELS-PE: the dataset (Llauca et al., 2026, version 2.0,
 doi:[10.5281/zenodo.23890227](https://doi.org/10.5281/zenodo.23890227)) and its description (Llauca et al., 2026,
 Earth System Science Data Discussions, doi:[10.5194/essd-2026-386](https://doi.org/10.5194/essd-2026-386)).

@@ -5,7 +5,8 @@
   "creators": [
     {
       "name": "Pajuelo Solis, Egor Lelis",
-      "affiliation": "School of Civil Engineering, Universidad Nacional de Barranca, Peru"
+      "affiliation": "School of Civil Engineering, Universidad Nacional de Barranca, Peru",
+      "orcid": "0009-0007-1975-4848"
     }
   ],
   "description": "<p>Code (Python, NeuralHydrology), configuration files, result tables, and supplemental figures (Figs. S1–S8) for the manuscript <em>Does Daily Skill Translate into Design Floods? A Leakage-Free Evaluation of Regional LSTM Networks against Donor Transfer in Ungauged Basins of Peru</em>, prepared for the Journal of Hydrologic Engineering (ASCE).</p><p>A regional LSTM trained on CAMELS-PE v2.0 is evaluated in 95 ungauged Peruvian basins with a spatial cross-validation in which no test basin shares drainage area with a training basin, and compared with donor transfer (nearest and most similar donor) for daily streamflow and the 100-year flood, before and after a cross-validated regional correction factor, with Holm-adjusted paired tests. A spatiotemporal validation withholds the hydrological years 2016–2017 and 2022–2023 from training. The raw CAMELS-PE data, trained model weights, and daily predictions are not included.</p>",

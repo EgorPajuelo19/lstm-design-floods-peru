@@ -6,6 +6,7 @@ authors:
   - family-names: "Pajuelo Solis"
     given-names: "Egor Lelis"
     affiliation: "School of Civil Engineering, Universidad Nacional de Barranca, Peru"
+    orcid: "https://orcid.org/0009-0007-1975-4848"
 version: "1.0.0"
 date-released: "2026-12-08"
 license: MIT

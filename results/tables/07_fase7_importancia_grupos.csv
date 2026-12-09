@@ -1,0 +1,8 @@
+group,type,n_basins,dKGE_median,dKGE_p25,dKGE_p75,n_Q100_basins,Q100_change_median,Q100_abs_change_median
+Rainfall,dynamic (time-shifted),95,-0.3402,-0.6026,-0.1234,45,-0.2763,0.3416
+Temperature & energy,dynamic (time-shifted),95,-0.2055,-0.3943,-0.0348,45,-0.1628,0.2259
+Climate attributes,static (permuted among test basins),95,-0.129,-0.4859,0.0205,45,-0.06,0.2843
+Topography,static (permuted among test basins),95,-0.0508,-0.2379,0.0475,45,-0.0161,0.186
+Land cover,static (permuted among test basins),95,-0.0216,-0.1432,0.0247,45,-0.0403,0.1652
+Geology,static (permuted among test basins),95,-0.0144,-0.1362,0.1033,45,0.0195,0.1488
+Reservoirs,static (permuted among test basins),95,0.0,-0.0772,0.0,45,0.0,0.0765

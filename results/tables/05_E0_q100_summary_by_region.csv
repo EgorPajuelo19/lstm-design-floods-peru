@@ -1,0 +1,37 @@
+method,region,correction,n_basins,median_rel_error,median_abs_rel_error,pct_underestimated,n_within_obs_ci95,iqr_log_ratio
+Donor: most similar,Atlantic,none,13,0.089,0.38,46.154,4,0.844
+Donor: most similar,Atlantic,single factor (CV),13,-0.204,0.436,61.538,4,0.992
+Donor: most similar,Atlantic,regression (CV),13,-0.295,0.537,69.231,1,1.132
+Donor: most similar,Pacific,none,27,0.501,0.571,29.63,9,0.91
+Donor: most similar,Pacific,single factor (CV),27,0.196,0.504,44.444,10,0.85
+Donor: most similar,Pacific,regression (CV),27,0.195,0.411,44.444,10,0.961
+Donor: most similar,Titicaca,none,5,0.359,0.359,20.0,2,0.793
+Donor: most similar,Titicaca,single factor (CV),5,0.02,0.404,40.0,2,0.897
+Donor: most similar,Titicaca,regression (CV),5,0.596,0.596,20.0,1,0.502
+Donor: nearest,Atlantic,none,13,0.121,0.591,46.154,3,1.338
+Donor: nearest,Atlantic,single factor (CV),13,-0.295,0.645,61.538,2,1.292
+Donor: nearest,Atlantic,regression (CV),13,-0.132,0.786,53.846,2,1.704
+Donor: nearest,Pacific,none,27,0.745,0.745,29.63,7,1.044
+Donor: nearest,Pacific,single factor (CV),27,0.097,0.426,44.444,10,1.045
+Donor: nearest,Pacific,regression (CV),27,0.273,0.563,37.037,8,1.059
+Donor: nearest,Titicaca,none,5,0.573,0.625,40.0,1,1.201
+Donor: nearest,Titicaca,single factor (CV),5,0.05,0.681,40.0,2,1.209
+Donor: nearest,Titicaca,regression (CV),5,-0.153,0.737,60.0,2,1.573
+LSTM hydrograph ensemble,Atlantic,none,13,-0.459,0.459,92.308,4,0.495
+LSTM hydrograph ensemble,Atlantic,single factor (CV),13,-0.066,0.316,53.846,4,0.697
+LSTM hydrograph ensemble,Atlantic,regression (CV),13,-0.105,0.32,61.538,5,0.421
+LSTM hydrograph ensemble,Pacific,none,27,-0.361,0.48,88.889,7,0.651
+LSTM hydrograph ensemble,Pacific,single factor (CV),27,0.022,0.401,48.148,15,0.785
+LSTM hydrograph ensemble,Pacific,regression (CV),27,0.279,0.498,25.926,11,0.589
+LSTM hydrograph ensemble,Titicaca,none,5,-0.257,0.479,80.0,3,0.622
+LSTM hydrograph ensemble,Titicaca,single factor (CV),5,0.217,0.64,40.0,1,0.763
+LSTM hydrograph ensemble,Titicaca,regression (CV),5,0.3,0.338,20.0,2,0.115
+LSTM quantile ensemble,Atlantic,none,13,-0.412,0.412,92.308,2,0.39
+LSTM quantile ensemble,Atlantic,single factor (CV),13,0.04,0.268,46.154,6,0.54
+LSTM quantile ensemble,Atlantic,regression (CV),13,-0.245,0.303,76.923,3,0.267
+LSTM quantile ensemble,Pacific,none,27,-0.353,0.486,77.778,8,0.909
+LSTM quantile ensemble,Pacific,single factor (CV),27,-0.025,0.508,51.852,11,1.039
+LSTM quantile ensemble,Pacific,regression (CV),27,0.325,0.541,29.63,10,0.639
+LSTM quantile ensemble,Titicaca,none,5,-0.287,0.383,60.0,1,0.734
+LSTM quantile ensemble,Titicaca,single factor (CV),5,0.12,0.579,40.0,3,0.789
+LSTM quantile ensemble,Titicaca,regression (CV),5,0.322,0.352,20.0,2,0.372

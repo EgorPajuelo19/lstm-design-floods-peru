@@ -1,0 +1,21 @@
+Group,Attribute,Description,Unit,Source
+Climate,p_mean,Mean daily precipitation (1981-2025),mm/day,PISCOp v3.0
+Climate,pet_mean,"Mean daily potential evapotranspiration, Hargreaves-Samani (reference; 1981-2025)",mm/day,Hargreaves-Samani (FAO-56 Eq. 52) from PISCOt v1.2
+Climate,aridity,Aridity index: pet_mean / p_mean,-,PISCOp v3.0 and PISCOt v1.2
+Climate,p_seasonality,"Seasonality and timing of precipitation (positive: precipitation peaks in phase with temperature, i.e. in summer; negative: in winter; Woods, 2009)",-,PISCOp v3.0
+Climate,high_prec_freq,Frequency of high-precipitation days (>= 5 times p_mean),days/year,PISCOp v3.0
+Climate,high_prec_dur,Average duration of high-precipitation events (consecutive days >= 5 times p_mean),days,PISCOp v3.0
+Climate,low_prec_freq,Frequency of dry days (< 1 mm/day),days/year,PISCOp v3.0
+Climate,low_prec_dur,Average duration of dry periods (consecutive days < 1 mm/day),days,PISCOp v3.0
+Topography,log_area,"log10 of: Catchment area (geodesic, WGS84 ellipsoid)",log10(km²),Catchment polygons
+Topography,elev_mean,Mean catchment elevation,m_asl,FABDEM v1.2
+Topography,slope_mean,"Mean catchment slope (pixel slope at 30 m, 1000 tan(slope), averaged over the catchment)",m/km,FABDEM v1.2
+Land cover,forest_perc,Percentage of the catchment covered by forest formation in 2024,%,"MapBiomas Peru, Ecuador and Colombia (Collection 4)"
+Land cover,agricul_perc,Percentage of the catchment covered by agricultural area (including pasture and planted forest) in 2024,%,"MapBiomas Peru, Ecuador and Colombia (Collection 4)"
+Land cover,non_forest_perc,Percentage of the catchment covered by natural non-forest formation in 2024,%,"MapBiomas Peru, Ecuador and Colombia (Collection 4)"
+Land cover,glacier_perc,Percentage of the catchment covered by glaciers in 2024,%,"MapBiomas Peru, Ecuador and Colombia (Collection 4)"
+Land cover,water_body_perc,"Percentage of the catchment covered by rivers, lakes and aquaculture in 2024 (excluding glaciers)",%,"MapBiomas Peru, Ecuador and Colombia (Collection 4)"
+Geology,geol_porosity,Area-weighted mean subsurface porosity,-,GLHYMPS v2.0
+Geology,geol_permeability,Area-weighted mean subsurface permeability,log10(m2),GLHYMPS v2.0
+Geology,carbonate_rocks_perc,Percentage of the catchment covered by carbonate sedimentary rocks (= glim_sc_perc),%,GLiM v1.1
+Reservoirs,log_reservoir_n,"log10(1 + n) of: Number of water reservoirs (dams) in the catchment, excluding tailings dams",−,ANA

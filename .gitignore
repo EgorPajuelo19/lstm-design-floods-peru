@@ -1,0 +1,16 @@
+# Raw and derived data (download CAMELS-PE from Zenodo; regenerate the rest)
+/data/raw/
+/data/external/
+/data/processed/nh/
+/data/processed/cache_07/
+
+# Training outputs and model weights
+# only the top-level training output folder (configs/runs/ holds the run YAML files and is kept)
+/runs/
+*.pt
+*.p
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

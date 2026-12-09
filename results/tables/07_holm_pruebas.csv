@@ -1,0 +1,29 @@
+family,method_A,method_B,statistic,n,wins_A,losses_A,p_sign,p_wilcoxon,median_diff_pp,diff_ci95_lo_pp,diff_ci95_hi_pp,p_sign_holm,p_wilcoxon_holm,family_size,A_better,survives_holm_sign_0.05,survives_holm_wilcoxon_0.05
+"F1 (primary, daily)",Base LSTM (ensemble),Donor: nearest,1 - daily KGE (95 basins),95,69,26,1.18281e-05,1.45461e-05,21.2575,15.59,30.0085,1.18281e-05,1.45461e-05,8,True,True,True
+"F1 (primary, daily)",Base LSTM (ensemble),Donor: most similar,1 - daily KGE (95 basins),95,75,20,1.16397e-08,4.19555e-08,23.9632,19.6184,29.9243,8.14776e-08,2.09778e-07,8,True,True,True
+"F1 (primary, daily)",E1 nsepeak (ensemble),Donor: nearest,1 - daily KGE (95 basins),95,70,25,4.27101e-06,5.94127e-06,16.2021,11.338,26.2163,8.54202e-06,1.18825e-05,8,True,True,True
+"F1 (primary, daily)",E1 nsepeak (ensemble),Donor: most similar,1 - daily KGE (95 basins),95,74,21,4.24989e-08,3.8931e-07,20.0988,15.2308,32.2334,2.12495e-07,1.16793e-06,8,True,True,True
+"F1 (primary, daily)",E2 CMAL mean (ensemble),Donor: nearest,1 - daily KGE (95 basins),95,75,20,1.16397e-08,2.52554e-08,21.189,15.6368,26.7528,8.14776e-08,1.51532e-07,8,True,True,True
+"F1 (primary, daily)",E2 CMAL mean (ensemble),Donor: most similar,1 - daily KGE (95 basins),95,77,18,7.25232e-10,4.59895e-10,25.6292,18.7787,30.9275,5.80186e-09,3.67916e-09,8,True,True,True
+"F1 (primary, daily)",E2 CMAL median (ensemble),Donor: nearest,1 - daily KGE (95 basins),95,71,24,1.4641e-06,5.28083e-08,21.6996,13.2648,30.667,4.39229e-06,2.11233e-07,8,True,True,True
+"F1 (primary, daily)",E2 CMAL median (ensemble),Donor: most similar,1 - daily KGE (95 basins),95,74,21,4.24989e-08,2.50321e-09,23.5611,17.6765,30.1447,2.12495e-07,1.75225e-08,8,True,True,True
+"F2 (primary, design)",Base LSTM (ensemble) [single factor CV],Donor: nearest [single factor CV],|Q100 rel. error| GEV (45 basins),45,27,18,0.232693,0.27648,9.12146,-7.35781,35.4227,1,1,8,True,False,False
+"F2 (primary, design)",Base LSTM (ensemble) [single factor CV],Donor: most similar [single factor CV],|Q100 rel. error| GEV (45 basins),45,25,20,0.551484,0.679077,2.29776,-6.27972,18.7167,1,1,8,True,False,False
+"F2 (primary, design)",E1 nsepeak (ensemble) [single factor CV],Donor: nearest [single factor CV],|Q100 rel. error| GEV (45 basins),45,26,19,0.371298,0.225197,11.4959,-6.24982,27.8224,1,1,8,True,False,False
+"F2 (primary, design)",E1 nsepeak (ensemble) [single factor CV],Donor: most similar [single factor CV],|Q100 rel. error| GEV (45 basins),45,25,20,0.551484,0.991083,3.00534,-17.837,15.6964,1,1,8,True,False,False
+"F2 (primary, design)",E2 CMAL mean (ensemble) [single factor CV],Donor: nearest [single factor CV],|Q100 rel. error| GEV (45 basins),45,29,16,0.0724543,0.109497,11.5746,3.10568,31.8549,0.579634,0.875978,8,True,False,False
+"F2 (primary, design)",E2 CMAL mean (ensemble) [single factor CV],Donor: most similar [single factor CV],|Q100 rel. error| GEV (45 basins),45,27,18,0.232693,0.695549,8.68743,-4.06298,13.9911,1,1,8,True,False,False
+"F2 (primary, design)",E2 CMAL median (ensemble) [single factor CV],Donor: nearest [single factor CV],|Q100 rel. error| GEV (45 basins),45,29,16,0.0724543,0.122789,14.2247,0.80892,33.4732,0.579634,0.875978,8,True,False,False
+"F2 (primary, design)",E2 CMAL median (ensemble) [single factor CV],Donor: most similar [single factor CV],|Q100 rel. error| GEV (45 basins),45,28,17,0.135156,0.695549,8.37879,-1.80258,16.6681,0.810939,1,8,True,False,False
+"F3 (secondary, vs base)",E1 nsepeak (ensemble),Base LSTM (ensemble),1 - daily KGE (95 basins),95,49,46,0.837556,0.979271,0.501973,-3.56751,3.11273,1,1,12,True,False,False
+"F3 (secondary, vs base)",E1 nsepeak (ensemble) [uncorrected],Base LSTM (ensemble) [uncorrected],|Q100 rel. error| GEV (45 basins),45,26,19,0.371298,0.553193,0.798531,-0.721691,2.50532,1,1,12,True,False,False
+"F3 (secondary, vs base)",E1 nsepeak (ensemble) [single factor CV],Base LSTM (ensemble) [single factor CV],|Q100 rel. error| GEV (45 basins),45,25,20,0.551484,0.545712,2.13463,-4.61238,3.76738,1,1,12,True,False,False
+"F3 (secondary, vs base)",E2 CMAL mean (ensemble),Base LSTM (ensemble),1 - daily KGE (95 basins),95,43,52,0.41191,0.587866,-0.685494,-3.1873,1.95954,1,1,12,False,False,False
+"F3 (secondary, vs base)",E2 CMAL mean (ensemble) [uncorrected],Base LSTM (ensemble) [uncorrected],|Q100 rel. error| GEV (45 basins),45,15,30,0.0356978,0.0515803,-4.47028,-8.78601,-1.51193,0.356978,0.515803,12,False,False,False
+"F3 (secondary, vs base)",E2 CMAL mean (ensemble) [single factor CV],Base LSTM (ensemble) [single factor CV],|Q100 rel. error| GEV (45 basins),45,24,21,0.765992,0.728911,0.518196,-3.91836,10.6783,1,1,12,True,False,False
+"F3 (secondary, vs base)",E2 CMAL median (ensemble),Base LSTM (ensemble),1 - daily KGE (95 basins),95,41,54,0.218054,0.926065,-1.53345,-4.79018,0.678463,1,1,12,False,False,False
+"F3 (secondary, vs base)",E2 CMAL median (ensemble) [uncorrected],Base LSTM (ensemble) [uncorrected],|Q100 rel. error| GEV (45 basins),45,14,31,0.0160944,0.0128624,-5.69976,-10.0536,-1.68659,0.177038,0.141486,12,False,False,False
+"F3 (secondary, vs base)",E2 CMAL median (ensemble) [single factor CV],Base LSTM (ensemble) [single factor CV],|Q100 rel. error| GEV (45 basins),45,23,22,1,0.823111,2.08042,-5.2115,12.4906,1,1,12,True,False,False
+"F3 (secondary, vs base)",E2 CMAL quantile q-CV (ensemble),Base LSTM (ensemble),1 - daily KGE (95 basins),95,35,60,0.0133787,0.00025973,-7.79156,-16.6136,-0.701957,0.160544,0.00311676,12,False,False,True
+"F3 (secondary, vs base)",E2 CMAL quantile q-CV (ensemble) [uncorrected],Base LSTM (ensemble) [uncorrected],|Q100 rel. error| GEV (45 basins),45,29,16,0.0724543,0.128439,5.40048,0.23658,8.99811,0.652088,1,12,True,False,False
+"F3 (secondary, vs base)",E2 CMAL quantile q-CV (ensemble) [single factor CV],Base LSTM (ensemble) [single factor CV],|Q100 rel. error| GEV (45 basins),45,27,18,0.232693,1,0.593536,-3.22689,3.34429,1,1,12,True,False,False

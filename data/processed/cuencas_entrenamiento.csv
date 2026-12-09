@@ -1,0 +1,105 @@
+gauge_id,gauge_name,gauge_region,area,anios_90,n_amax_years,reservoir_dor,regulacion,nested_group_id,casi_sin_caudal,amax_20yr
+PE_110139,Picoy,Pacific,357.7520,5,4,,unknown,PE_4724966C,False,False
+PE_111151,Puente Magdalena,Pacific,1266.0660,25,22,4.7249,moderate,PE_212500,False,True
+PE_1113346,Napo,Atlantic,27324.8930,15,15,0.0000,low,PE_2401081,False,False
+PE_1113355,La Pastora,Atlantic,56372.5650,9,9,,unknown,PE_30455012121,False,False
+PE_113,Malvados,Pacific,1383.1460,12,12,,unknown,PE_113,True,False
+PE_117059,Ancoaque,Titicaca,359.1480,21,21,0.0000,low,PE_117060,False,True
+PE_117060,Chuapalca Alternativa Alta,Titicaca,1222.6540,11,10,3.9810,moderate,PE_117060,False,False
+PE_200907,Racarumi,Pacific,2364.2560,43,42,0.0267,low,PE_200907,False,True
+PE_201201,Puente Sanchez Cerro,Pacific,7547.0790,18,18,0.0000,low,PE_201201,True,False
+PE_201204,Yonan Gore,Pacific,3290.5350,41,40,0.0069,low,PE_201204,False,True
+PE_202906,Chosica,Pacific,2321.9230,24,25,13.5229,moderate,PE_202906,False,True
+PE_203501,Conta,Pacific,2988.0690,7,9,4.2514,moderate,PE_203501,False,False
+PE_204504,Ocona,Pacific,15968.2170,20,18,0.5186,low,PE_204504,False,False
+PE_204804,Tumilaca,Pacific,468.2460,24,23,0.0000,low,PE_204804,False,True
+PE_210006,Shanao,Atlantic,8491.6270,5,4,,unknown,PE_2401081,False,False
+PE_210201,Puente Huancane,Titicaca,3538.5900,37,35,0.0000,low,PE_210201,False,True
+PE_210301,Puente Carretera Ilave,Titicaca,7752.9340,34,33,0.0000,low,PE_210301,False,True
+PE_210405,Lampa,Titicaca,1513.9760,6,14,0.0000,low,PE_210407,False,False
+PE_211001,Salinar,Pacific,3663.8690,39,40,0.0000,low,PE_211001,False,True
+PE_211408,Condorcerro,Pacific,10397.8570,43,43,3.8947,moderate,PE_211408,False,True
+PE_212500,Agua Azul,Pacific,1963.7940,18,18,12.7539,moderate,PE_212500,False,False
+PE_212600,Huayabamba,Atlantic,13890.3660,12,11,0.0000,low,PE_2401081,False,False
+PE_212700,Antapucro,Pacific,950.4010,8,8,,unknown,PE_212700,False,False
+PE_212900,La Capilla,Pacific,2123.6540,35,35,0.4173,low,PE_212900,False,True
+PE_213403,Letrayoc,Pacific,3091.1530,39,39,7.6033,moderate,PE_213403,False,True
+PE_213500,Los Molinos,Pacific,2119.8340,12,20,0.0000,low,PE_213500,False,True
+PE_213504,El Tambo Huamani,Pacific,1876.0850,8,13,0.0000,low,PE_213500,False,False
+PE_213600,Llauta,Pacific,215.2140,10,9,0.0000,low,PE_213600,False,False
+PE_220105,San Regis,Atlantic,361742.5970,26,25,0.0079,low,PE_2401081,False,True
+PE_220107,Borja,Atlantic,114179.4410,36,39,0.0271,low,PE_2401081,False,True
+PE_220201,Crisnejas,Atlantic,4154.5940,12,11,0.3583,low,PE_2401081,False,False
+PE_220205,Jesus Tunel,Atlantic,767.8070,44,43,1.4100,low,PE_2401081,False,True
+PE_220206,Namora Bocatoma,Atlantic,446.2370,11,10,0.0000,low,PE_2401081,False,False
+PE_220213,Mashcon,Atlantic,280.3610,10,8,,unknown,PE_2401081,False,False
+PE_220405,Cacao,Atlantic,936.7040,10,10,0.0000,low,PE_2401081,False,False
+PE_221106,Llaucano Corellama,Atlantic,606.5180,26,25,0.0000,low,PE_2401081,False,True
+PE_221309,San Rafael,Atlantic,998.7500,6,5,,unknown,PE_2401081,False,False
+PE_221501,Los Naranjos,Atlantic,5724.9780,6,7,0.0000,low,PE_2401081,False,False
+PE_221811,Puente Higueras,Atlantic,663.6670,8,9,0.0000,low,PE_2401081,False,False
+PE_230002,Taruca,Atlantic,5602.2710,8,8,0.0324,low,PE_2401081,False,False
+PE_230601,Chazuta,Atlantic,68815.5320,16,15,0.0011,low,PE_2401081,False,False
+PE_230712,Huallpoca,Pacific,1168.3160,13,15,0.0000,low,PE_230712,False,False
+PE_230715,Picota,Atlantic,56855.2520,20,18,0.0010,low,PE_2401081,False,False
+PE_231101,Puerto Inca,Atlantic,22307.9450,22,20,0.0000,low,PE_2401081,False,True
+PE_231201,Puente Aguaytia,Atlantic,1578.3450,5,4,,low,PE_2401081,False,False
+PE_240103,Tamshiyacu,Atlantic,722151.7730,42,41,0.2625,low,PE_2401081,False,True
+PE_2401081,Tabatinga,Atlantic,877666.0480,37,36,0.2175,low,PE_2401081,False,True
+PE_240111,Bellavista,Atlantic,100093.0750,33,31,0.0000,low,PE_2401081,False,True
+PE_250101,Requena,Atlantic,347719.8840,22,22,0.6696,low,PE_2401081,False,True
+PE_250405,Paucartambo,Atlantic,2438.3380,15,17,,unknown,PE_2401081,False,False
+PE_250501,Rio Tulumayo,Atlantic,3048.0390,29,28,0.0770,low,PE_2401081,False,True
+PE_251001,Puente Pampas,Atlantic,18787.0100,5,7,18.1811,moderate,PE_2401081,False,False
+PE_251105,Lagarto,Atlantic,191059.0100,8,9,1.1608,low,PE_2401081,False,False
+PE_270503,Puente Zapatilla,Titicaca,382.6690,25,27,0.0000,low,PE_270503,False,True
+PE_30455012121,Amaru Mayu,Atlantic,90713.5740,6,7,,unknown,PE_30455012121,False,False
+PE_472191AC,Socsi,Pacific,5807.8120,34,39,1.8157,low,PE_472191AC,False,True
+PE_472210B6,Rio Grande,Atlantic,67.8680,6,11,0.0000,low,PE_2401081,False,False
+PE_4722F344,La Tranca,Pacific,1931.4340,21,20,19.9292,moderate,PE_4722F344,False,True
+PE_4724966C,Sayan,Pacific,2854.5520,37,36,6.9742,moderate,PE_4724966C,False,True
+PE_4724A3F6,El Tigre,Pacific,4710.1330,44,42,0.0000,low,PE_47E024BC,False,True
+PE_4724D566,Cirato,Pacific,1620.0510,17,17,0.0000,low,PE_200907,False,False
+PE_472501F4,Balsas,Atlantic,28709.8840,12,11,0.0563,low,PE_2401081,False,False
+PE_47251282,Puente Ramis,Titicaca,14842.3890,35,34,1.3773,low,PE_47251282,False,True
+PE_47270400,Tingo Maria,Atlantic,12212.2880,23,23,0.0048,low,PE_2401081,False,True
+PE_472935F2,Intihuatana Km105,Atlantic,9573.3190,11,11,10.8667,moderate,PE_2401081,False,False
+PE_472A571A,Huallape,Atlantic,9209.0200,9,9,0.0000,low,PE_2401081,False,False
+PE_472A6280,Pisac,Atlantic,7032.6500,27,30,18.1084,moderate,PE_2401081,False,True
+PE_472A9204,Chilca,Atlantic,9196.3850,5,5,11.8951,moderate,PE_2401081,False,False
+PE_472AE494,Santa Rosa Chapimarca,Atlantic,5005.4900,6,5,,unknown,PE_2401081,False,False
+PE_472B2370,Magunchal,Atlantic,4564.7740,7,7,0.0000,low,PE_2401081,False,False
+PE_472B3006,Cumba,Atlantic,36512.9170,11,10,0.0371,low,PE_2401081,False,False
+PE_472B607A,Corral Quemado,Atlantic,45013.5310,9,9,0.2243,low,PE_2401081,False,False
+PE_472B8388,Pucallpa-Corhidro,Atlantic,260935.9550,18,19,0.7886,low,PE_2401081,False,False
+PE_472B90FE,Pariacancha,Pacific,151.8110,6,5,11.0421,moderate,PE_212500,False,False
+PE_472C44A2,Puente Cunyac,Atlantic,24656.8160,16,15,0.8285,low,PE_2401081,False,False
+PE_472D1624,Puente Perez,Atlantic,9554.2810,5,4,,unknown,PE_2401081,False,False
+PE_472DA5AA,Puente Bella,Atlantic,2625.5070,5,4,,low,PE_2401081,False,False
+PE_472E5220,Puente Palmira,Pacific,112.7690,11,10,0.0000,low,PE_211001,False,False
+PE_472E74CC,Puente Coina,Pacific,310.0990,6,8,0.0000,low,PE_211001,False,False
+PE_472ED434,Sumbay,Pacific,571.0520,12,19,0.0000,low,PE_204707,False,False
+PE_47E01126,Cabo Inga,Pacific,4305.2640,7,10,0.0000,low,PE_47E024BC,False,False
+PE_47E024BC,Puente Tumbes,Pacific,5291.1730,5,5,,low,PE_47E024BC,False,False
+PE_47E074C0,Hacienda Barrios,Pacific,421.9940,9,9,0.0000,low,PE_201201,False,False
+PE_47E08444,San Pedro,Pacific,158.1190,5,5,,low,PE_201201,False,False
+PE_47E0A2A8,El Tambo,Pacific,2175.4740,28,27,0.0000,low,PE_211001,False,True
+PE_47E0C74E,Puente Internacional Macara,Pacific,2499.8180,6,5,0.0000,low,PE_47E0B1DE,False,False
+PE_47E0D438,Alamor,Pacific,1184.2660,10,9,0.0000,low,PE_47E0B1DE,False,False
+PE_47E13530,Cerro Blanco,Pacific,412.0910,13,14,0.0000,low,PE_47E13530,False,False
+PE_47E143A0,Caplina,Pacific,150.3640,7,7,0.0000,low,PE_47E195C8,False,False
+PE_47E150D6,Puente Talapalca,Pacific,1215.0670,9,8,17.4167,moderate,PE_4722F344,False,False
+PE_47E1654C,Coranchay,Pacific,912.3220,5,3,,low,PE_47E186BE,False,False
+PE_47E186BE,Puente Viejo,Pacific,3577.3430,18,17,3.7704,moderate,PE_47E186BE,False,False
+PE_47E195C8,Challata,Pacific,506.2650,16,17,0.0000,low,PE_47E195C8,False,False
+PE_47E1A052,Coruca,Pacific,1783.5310,21,20,19.4626,moderate,PE_4722F344,False,True
+PE_47E1C5B4,Canad,Pacific,243.5790,11,10,0.0000,low,PE_200907,False,False
+PE_47E1E358,Puente Amban,Pacific,737.8930,7,7,0.0000,low,PE_200907,False,False
+PE_47E1F02E,Tunel Chotano,Atlantic,396.1970,11,10,0.0000,low,PE_2401081,False,False
+PE_47E207A4,Tongod,Pacific,278.5650,8,7,0.0000,low,PE_200907,False,False
+PE_47E214D2,Santo Domingo,Pacific,1852.1130,30,29,6.2857,moderate,PE_47E214D2,False,True
+PE_47E257D8,Vichaycocha,Pacific,159.3450,6,5,,unknown,PE_47E214D2,False,False
+PE_47E2E456,Puente Tocache,Atlantic,23217.5320,28,27,0.0024,low,PE_2401081,False,True
+PE_47E9177A,El Ciruelo,Pacific,7017.7390,41,38,0.0000,low,PE_47E0B1DE,False,True
+PE_47E9F488,Obrajillo,Pacific,377.0140,32,29,5.6555,moderate,PE_212500,False,True
+PE_4994910001,Egemsa Km105,Atlantic,9577.6290,32,35,9.9816,moderate,PE_2401081,False,True

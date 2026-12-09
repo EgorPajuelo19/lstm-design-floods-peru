@@ -1,0 +1,12 @@
+family,comparison,metric,unit,n,wins,losses,p_sign,p_wilcoxon,median_diff_pp,diff_ci95_lo_pp,diff_ci95_hi_pp,p_sign_holm,p_wilcoxon_holm,survives_holm_sign_0.05,survives_holm_wilcoxon_0.05
+"F4 (primary, all regions)",Temporal LSTM (ensemble) vs Donor: nearest,one_minus_KGE,basin (mean of valid years),91,57,34,0.0205842,0.00546189,15.2225,2.91753,31.0851,0.0617526,0.0163857,False,True
+"F4 (primary, all regions)",Temporal LSTM (ensemble) vs Donor: most similar,one_minus_KGE,basin (mean of valid years),91,64,27,0.000132163,3.41408e-05,31.4673,7.31308,46.5274,0.00079298,0.000204845,True,True
+"F4 (primary, all regions)",Temporal LSTM (ensemble) vs Donor: nearest,abs_peak_rel_error,basin (mean of valid years),91,60,31,0.00311269,0.00307127,8.98195,4.09789,23.0784,0.0155634,0.0122851,True,True
+"F4 (primary, all regions)",Temporal LSTM (ensemble) vs Donor: most similar,abs_peak_rel_error,basin (mean of valid years),91,60,31,0.00311269,0.000183858,16.4937,6.38265,32.7611,0.0155634,0.000919292,True,True
+"F4 (primary, all regions)",Temporal LSTM (ensemble) vs Base LSTM (ensemble),one_minus_KGE,basin (mean of valid years),91,46,45,1,0.459222,0.220122,-3.05897,3.6753,1,0.918444,False,False
+"F4 (primary, all regions)",Temporal LSTM (ensemble) vs Base LSTM (ensemble),abs_peak_rel_error,basin (mean of valid years),91,44,47,0.834081,0.473756,-0.884427,-5.01793,2.36758,1,0.918444,False,False
+"F4-Pac (secondary, Pacific)",Temporal LSTM (ensemble) vs Donor: nearest,one_minus_KGE,basin (mean of valid years),49,25,24,1,0.56048,1.42978,-17.1474,25.9958,1,0.991676,False,False
+"F4-Pac (secondary, Pacific)",Temporal LSTM (ensemble) vs Donor: most similar,one_minus_KGE,basin (mean of valid years),49,29,20,0.25287,0.0610659,15.9948,-1.76924,44.4994,0.758609,0.183198,False,False
+"F4-Pac (secondary, Pacific)",Temporal LSTM (ensemble) vs Donor: nearest,abs_peak_rel_error,basin (mean of valid years),49,29,20,0.25287,0.495838,5.3936,-10.3119,20.8795,0.758609,0.991676,False,False
+"F4-Pac (secondary, Pacific)",Temporal LSTM (ensemble) vs Donor: most similar,abs_peak_rel_error,basin (mean of valid years),49,31,18,0.0854331,0.0195173,21.4475,-0.734474,39.1558,0.341733,0.0780693,False,False
+H-T2 (single test),Temporal LSTM (ensemble): share of basins with peak underestimated,peak_rel_error (signed),basin (mean of valid years),91,53,38,0.141793,,-9.61587,-25.8803,7.40824,0.141793,,False,False

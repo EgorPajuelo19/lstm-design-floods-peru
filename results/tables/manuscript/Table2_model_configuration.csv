@@ -1,0 +1,23 @@
+Setting,Value
+Model,CudaLSTM (NeuralHydrology 1.13)
+Hidden size,256
+Input sequence length (days),365
+Initial forget-gate bias,3
+Output dropout,0.4
+Optimizer,Adam
+Learning rate (epoch: value),0: 0.001; 10: 0.0005; 25: 0.0001
+Batch size,256
+"Epochs (fixed, no early stopping)",30
+Gradient clipping (norm),1
+Dynamic inputs,"prec_pisco, tmin, tmax, pet_pt, srad, vprp"
+Static attributes,20 (Table 1b)
+Target,flow_obs (mm d⁻¹)
+Training/test period,1982–2025 (1981 as warm-up); spatial CV
+Spatial CV,"5 folds without shared drainage area; 3 seeds (42, 43, 44); ensemble = mean of seeds"
+Base loss,NSE* (basin-normalised MSE)
+E1 loss,"peak-weighted NSE*: w(F) = (1 + 9F⁴)/2.8, F = within-basin non-exceedance of observed flow"
+E2 head / loss,"CMAL, 3 asymmetric Laplace components, NLL; 100 samples/day; negative samples clipped to 0"
+E2 deterministic hydrographs (preregistered),"daily mean, median, and quantile q∈{0.50,0.75,0.90} chosen by CV"
+Hardware: base,"NVIDIA RTX 4060 Laptop (8 GB), torch 2.14.1+cu126"
+Hardware: E1,"NVIDIA A40 (48 GB, RunPod), torch 2.8.0+cu128"
+Hardware: E2,A40 (13 runs) + RTX 4060 Laptop (2 runs re-trained after NaN loss; 0 skipped batches)

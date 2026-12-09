@@ -1,0 +1,4 @@
+region,n,KGE_base,KGE_E2median,n_Q100,Q100_ratio_base,Q100_ratio_E2median,Q100err_cf_E2median
+Atlantic,38,0.561,0.54,13,0.541,0.403,-0.138
+Pacific,50,0.405,0.467,27,0.639,0.436,0.047
+Titicaca,7,0.141,0.322,5,0.743,0.468,0.037

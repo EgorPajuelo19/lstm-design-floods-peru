@@ -1,0 +1,137 @@
+gauge_id,gauge_name,gauge_region,area,nested_group_id,entrenamiento,frecuencia,unidad,fold,rol_espacial
+PE_472A9204,Chilca,Atlantic,9196.4,PE_2401081,True,False,PE_4994910001,4.0,cv
+PE_210003,Huancasaya,Titicaca,1992.9,PE_210003,False,False,PE_210003,,not_used
+PE_204617,Huatiapa,Pacific,13274.2,PE_204617,False,False,PE_204617,,not_used
+PE_472935F2,Intihuatana Km105,Atlantic,9573.3,PE_2401081,True,False,PE_4994910001,4.0,cv
+PE_210406,Puente Isla Cabanillas,Titicaca,2893.3,PE_210407,False,False,PE_210407,,not_used
+PE_270503,Puente Zapatilla,Titicaca,382.7,PE_270503,True,True,PE_270503,0.0,cv
+PE_472ED434,Sumbay,Pacific,571.1,PE_204707,True,True,PE_204707,2.0,cv
+PE_204905,La Pascana,Pacific,12768.2,PE_240108,False,False,PE_240108,,not_used
+PE_204504,Ocona,Pacific,15968.2,PE_204504,True,True,PE_204504,4.0,cv
+PE_250405,Paucartambo,Atlantic,2438.3,PE_2401081,True,True,PE_250405,2.0,cv
+PE_472A6280,Pisac,Atlantic,7032.6,PE_2401081,True,True,PE_4994910001,4.0,cv
+PE_210102,Puente Azangaro,Titicaca,8260.7,PE_47251282,False,False,PE_47251282,,not_used
+PE_210301,Puente Carretera Ilave,Titicaca,7752.9,PE_210301,True,True,PE_210301,1.0,cv
+PE_210407,Puente Coata-Unocolla,Titicaca,4441.2,PE_210407,False,False,PE_210407,,not_used
+PE_472C44A2,Puente Cunyac,Atlantic,24656.8,PE_2401081,True,True,PE_472C44A2,2.0,cv
+PE_204707,Puente El Diablo,Pacific,6329.6,PE_204707,False,False,PE_204707,,not_used
+PE_210201,Puente Huancane,Titicaca,3538.6,PE_210201,True,True,PE_210201,0.0,cv
+PE_47251282,Puente Ramis,Titicaca,14842.4,PE_47251282,True,True,PE_47251282,3.0,cv
+PE_270300,Rio Verde,Titicaca,1796.2,PE_210407,False,False,PE_210407,,not_used
+PE_114118,Sallca,Atlantic,2040.8,PE_2401081,False,False,PE_4994910001,,not_used
+PE_472AE494,Santa Rosa Chapimarca,Atlantic,5005.5,PE_2401081,True,False,PE_472AE494,2.0,cv
+PE_472EE1AE,Tingo Grande,Pacific,1696.6,PE_204707,False,False,PE_204707,,not_used
+PE_47E0D438,Alamor,Pacific,1184.3,PE_47E0B1DE,True,False,PE_47E0B1DE,3.0,cv
+PE_47E01126,Cabo Inga,Pacific,4305.3,PE_47E024BC,True,False,PE_47E024BC,1.0,cv
+PE_47E9177A,El Ciruelo,Pacific,7017.7,PE_47E0B1DE,True,True,PE_47E0B1DE,3.0,cv
+PE_4724A3F6,El Tigre,Pacific,4710.1,PE_47E024BC,True,True,PE_47E024BC,1.0,cv
+PE_47E074C0,Hacienda Barrios,Pacific,422.0,PE_201201,True,False,PE_201201,2.0,cv
+PE_47E09732,La Ardilla,Pacific,11919.8,PE_47E0B1DE,False,False,PE_47E0B1DE,,not_used
+PE_47E0C74E,Puente Internacional Macara,Pacific,2499.8,PE_47E0B1DE,True,False,PE_47E0B1DE,3.0,cv
+PE_47E0B1DE,Puente Simon Rodriguez,Pacific,17513.4,PE_47E0B1DE,False,False,PE_47E0B1DE,,not_used
+PE_47E0415A,Puente Nacara,Pacific,4664.2,PE_201201,False,False,PE_201201,,not_used
+PE_47E024BC,Puente Tumbes,Pacific,5291.2,PE_47E024BC,True,False,PE_47E024BC,1.0,cv
+PE_47E08444,San Pedro,Pacific,158.1,PE_201201,True,False,PE_201201,2.0,cv
+PE_47E0522C,Tambogrande,Pacific,6414.6,PE_201201,False,False,PE_201201,,not_used
+PE_472501F4,Balsas,Atlantic,28709.9,PE_2401081,True,False,PE_472B607A,0.0,cv
+PE_220107,Borja,Atlantic,114179.4,PE_2401081,True,True,trunk,,temporal_only
+PE_220405,Cacao,Atlantic,936.7,PE_2401081,True,False,PE_472B607A,0.0,cv
+PE_220611,Chotano Lajas,Atlantic,358.4,PE_2401081,False,False,PE_472B607A,,not_used
+PE_4724D566,Cirato,Pacific,1620.1,PE_200907,True,True,PE_200907,2.0,cv
+PE_472B607A,Corral Quemado,Atlantic,45013.5,PE_2401081,True,False,PE_472B607A,0.0,cv
+PE_220201,Crisnejas,Atlantic,4154.6,PE_2401081,True,False,PE_472B607A,0.0,cv
+PE_472B3006,Cumba,Atlantic,36512.9,PE_2401081,True,False,PE_472B607A,0.0,cv
+PE_47E0A2A8,El Tambo,Pacific,2175.5,PE_211001,True,True,PE_211001,4.0,cv
+PE_472A571A,Huallape,Atlantic,9209.0,PE_2401081,True,False,PE_472A571A,2.0,cv
+PE_220205,Jesus Tunel,Atlantic,767.8,PE_2401081,True,True,PE_472B607A,0.0,cv
+PE_221106,Llaucano Corellama,Atlantic,606.5,PE_2401081,True,True,PE_472B607A,0.0,cv
+PE_221501,Los Naranjos,Atlantic,5725.0,PE_2401081,True,False,PE_221501,3.0,cv
+PE_220213,Mashcon,Atlantic,280.4,PE_2401081,True,False,PE_472B607A,0.0,cv
+PE_220206,Namora Bocatoma,Atlantic,446.2,PE_2401081,True,False,PE_472B607A,0.0,cv
+PE_47E1E358,Puente Amban,Pacific,737.9,PE_200907,True,False,PE_200907,2.0,cv
+PE_472E74CC,Puente Coina,Pacific,310.1,PE_211001,True,False,PE_211001,4.0,cv
+PE_472E5220,Puente Palmira,Pacific,112.8,PE_211001,True,False,PE_211001,4.0,cv
+PE_47E1D6C2,Puente San Carlos,Pacific,2303.3,PE_200907,False,False,PE_200907,,not_used
+PE_472210B6,Rio Grande,Atlantic,67.9,PE_2401081,True,False,PE_472B607A,0.0,cv
+PE_211001,Salinar,Pacific,3663.9,PE_211001,True,True,PE_211001,4.0,cv
+PE_47E207A4,Tongod,Pacific,278.6,PE_200907,True,False,PE_200907,2.0,cv
+PE_47E1F02E,Tunel Chotano,Atlantic,396.2,PE_2401081,True,False,PE_472B607A,0.0,cv
+PE_212700,Antapucro,Pacific,950.4,PE_212700,True,False,PE_212700,3.0,cv
+PE_202906,Chosica,Pacific,2321.9,PE_202906,True,True,PE_202906,1.0,cv
+PE_212900,La Capilla,Pacific,2123.7,PE_212900,True,True,PE_212900,0.0,cv
+PE_47E9F488,Obrajillo,Pacific,377.0,PE_212500,True,True,PE_212500,3.0,cv
+PE_472B90FE,Pariacancha,Pacific,151.8,PE_212500,True,False,PE_212500,3.0,cv
+PE_110139,Picoy,Pacific,357.8,PE_4724966C,True,False,PE_4724966C,1.0,cv
+PE_230931,Puente Brena,Atlantic,10632.5,PE_2401081,False,False,PE_230931,,not_used
+PE_111151,Puente Magdalena,Pacific,1266.1,PE_212500,True,True,PE_212500,3.0,cv
+PE_212604,Rio Blanco,Pacific,204.2,PE_202906,False,False,PE_202906,,not_used
+PE_250501,Rio Tulumayo,Atlantic,3048.0,PE_2401081,True,True,PE_250502,3.0,cv
+PE_230803,Rumichaca,Atlantic,268.6,PE_2401081,False,False,PE_230931,,not_used
+PE_47E214D2,Santo Domingo,Pacific,1852.1,PE_47E214D2,True,True,PE_47E214D2,3.0,cv
+PE_4724966C,Sayan,Pacific,2854.6,PE_4724966C,True,True,PE_4724966C,1.0,cv
+PE_472191AC,Socsi,Pacific,5807.8,PE_472191AC,True,True,PE_472191AC,0.0,cv
+PE_47E257D8,Vichaycocha,Pacific,159.3,PE_47E214D2,True,False,PE_47E214D2,3.0,cv
+PE_203501,Conta,Pacific,2988.1,PE_203501,True,False,PE_203501,0.0,cv
+PE_213504,El Tambo Huamani,Pacific,1876.1,PE_213500,True,False,PE_213500,0.0,cv
+PE_230712,Huallpoca,Pacific,1168.3,PE_230712,True,True,PE_230712,1.0,cv
+PE_213403,Letrayoc,Pacific,3091.2,PE_213403,True,True,PE_213403,4.0,cv
+PE_213600,Llauta,Pacific,215.2,PE_213600,True,False,PE_213600,2.0,cv
+PE_213500,Los Molinos,Pacific,2119.8,PE_213500,True,True,PE_213500,0.0,cv
+PE_117059,Ancoaque,Titicaca,359.1,PE_117060,True,True,PE_117060,2.0,cv
+PE_215000,Canal Uchusuma,Titicaca,262.3,PE_215000,False,False,PE_215000,,not_used
+PE_47E143A0,Caplina,Pacific,150.4,PE_47E195C8,True,False,PE_47E195C8,4.0,cv
+PE_47E13530,Cerro Blanco,Pacific,412.1,PE_47E13530,True,False,PE_47E13530,1.0,cv
+PE_47E195C8,Challata,Pacific,506.3,PE_47E195C8,True,True,PE_47E195C8,4.0,cv
+PE_117060,Chuapalca Alternativa Alta,Titicaca,1222.7,PE_117060,True,False,PE_117060,2.0,cv
+PE_47E1654C,Coranchay,Pacific,912.3,PE_47E186BE,True,False,PE_47E186BE,4.0,cv
+PE_47E1A052,Coruca,Pacific,1783.5,PE_4722F344,True,True,PE_4722F344,0.0,cv
+PE_47E150D6,Puente Talapalca,Pacific,1215.1,PE_4722F344,True,False,PE_4722F344,0.0,cv
+PE_47E186BE,Puente Viejo,Pacific,3577.3,PE_47E186BE,True,True,PE_47E186BE,4.0,cv
+PE_204804,Tumilaca,Pacific,468.2,PE_204804,True,True,PE_204804,4.0,cv
+PE_221801,Cumbaza,Atlantic,180.2,PE_2401081,False,False,PE_230601,,not_used
+PE_212600,Huayabamba,Atlantic,13890.4,PE_2401081,True,False,PE_230601,1.0,cv
+PE_230715,Picota,Atlantic,56855.3,PE_2401081,True,True,PE_230601,1.0,cv
+PE_231201,Puente Aguaytia,Atlantic,1578.3,PE_2401081,True,False,PE_231201,2.0,cv
+PE_472DA5AA,Puente Bella,Atlantic,2625.5,PE_2401081,True,False,PE_230601,1.0,cv
+PE_221811,Puente Higueras,Atlantic,663.7,PE_2401081,True,False,PE_230601,1.0,cv
+PE_472D1624,Puente Perez,Atlantic,9554.3,PE_2401081,True,False,PE_230601,1.0,cv
+PE_47E2E456,Puente Tocache,Atlantic,23217.5,PE_2401081,True,True,PE_230601,1.0,cv
+PE_231101,Puerto Inca,Atlantic,22307.9,PE_2401081,True,True,PE_231101,3.0,cv
+PE_221309,San Rafael,Atlantic,998.8,PE_2401081,True,False,PE_230601,1.0,cv
+PE_210006,Shanao,Atlantic,8491.6,PE_2401081,True,False,PE_230601,1.0,cv
+PE_230002,Taruca,Atlantic,5602.3,PE_2401081,True,False,PE_230601,1.0,cv
+PE_47270400,Tingo Maria,Atlantic,12212.3,PE_2401081,True,True,PE_230601,1.0,cv
+PE_240103,Tamshiyacu,Atlantic,722151.8,PE_2401081,True,True,trunk,,temporal_only
+PE_211408,Condorcerro,Pacific,10397.9,PE_211408,True,True,PE_211408,1.0,cv
+PE_472B2370,Magunchal,Atlantic,4564.8,PE_2401081,True,False,PE_221501,3.0,cv
+PE_47E1C5B4,Canad,Pacific,243.6,PE_200907,True,False,PE_200907,2.0,cv
+PE_4723C424,Bocatoma La Zamba,Pacific,2126.1,PE_47E0B1DE,False,False,PE_47E0B1DE,,not_used
+PE_201204,Yonan Gore,Pacific,3290.5,PE_201204,True,True,PE_201204,2.0,cv
+PE_212500,Agua Azul,Pacific,1963.8,PE_212500,True,True,PE_212500,3.0,cv
+PE_47A00F5E,Antioquia,Pacific,806.4,PE_212700,False,False,PE_212700,,not_used
+PE_47A03AC4,Autisha,Pacific,792.5,PE_202906,False,False,PE_202906,,not_used
+PE_230801,Pallanga,Atlantic,382.1,PE_2401081,False,False,PE_230931,,not_used
+PE_47E22148,Puente Callantama,Pacific,1261.1,PE_47E214D2,False,False,PE_47E214D2,,not_used
+PE_211404,San Pedro,Pacific,1781.5,PE_211408,False,False,PE_211408,,not_used
+PE_472E24B0,Santa Eulalia,Pacific,1079.7,PE_202906,False,False,PE_202906,,not_used
+PE_4722F344,La Tranca,Pacific,1931.4,PE_4722F344,True,True,PE_4722F344,0.0,cv
+PE_250101,Requena,Atlantic,347719.9,PE_2401081,True,True,trunk,,temporal_only
+PE_220105,San Regis,Atlantic,361742.6,PE_2401081,True,True,trunk,,temporal_only
+PE_240111,Bellavista,Atlantic,100093.1,PE_2401081,True,True,trunk,,temporal_only
+PE_230601,Chazuta,Atlantic,68815.5,PE_2401081,True,True,PE_230601,1.0,cv
+PE_221804,Biavo,Atlantic,5950.8,PE_2401081,False,False,PE_230601,,not_used
+PE_472B8388,Pucallpa-Corhidro,Atlantic,260936.0,PE_2401081,True,True,trunk,,temporal_only
+PE_250502,Puente Chirani,Atlantic,11399.2,PE_2401081,False,False,PE_250502,,not_used
+PE_251001,Puente Pampas,Atlantic,18787.0,PE_2401081,True,False,PE_251001,4.0,cv
+PE_210405,Lampa,Titicaca,1514.0,PE_210407,True,False,PE_210407,4.0,cv
+PE_200907,Racarumi,Pacific,2364.3,PE_200907,True,True,PE_200907,2.0,cv
+PE_113,Malvados,Pacific,1383.1,PE_113,True,False,PE_113,0.0,cv
+PE_201201,Puente Sanchez Cerro,Pacific,7547.1,PE_201201,True,True,PE_201201,2.0,cv
+PE_240108,Puente Santa Rosa,Pacific,12862.4,PE_240108,False,False,PE_240108,,not_used
+PE_30455012121,Amaru Mayu,Atlantic,90713.6,PE_30455012121,True,False,trunk,,temporal_only
+PE_4994910001,Egemsa Km105,Atlantic,9577.6,PE_2401081,True,True,PE_4994910001,4.0,cv
+PE_230906,Puente Stuart,Atlantic,9169.9,PE_2401081,False,False,PE_230931,,not_used
+PE_251105,Lagarto,Atlantic,191059.0,PE_2401081,True,False,trunk,,temporal_only
+PE_1113355,La Pastora,Atlantic,56372.6,PE_30455012121,True,False,PE_1113355,3.0,cv
+PE_1113346,Napo,Atlantic,27324.9,PE_2401081,True,True,PE_1113346,3.0,cv
+PE_2401081,Tabatinga,Atlantic,877666.0,PE_2401081,True,True,trunk,,temporal_only

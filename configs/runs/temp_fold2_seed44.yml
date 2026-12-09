@@ -1,0 +1,119 @@
+# =============================================================================
+# LSTM regional base — CAMELS-PE v2.0 (NeuralHydrology 1.13)
+# Validación espacial por grupos sin solapamiento de área (configs/folds/).
+# Las listas train/test, la semilla, el dispositivo y las épocas se reemplazan
+# por corrida con src/corridas.py; este archivo es la plantilla común.
+# Todas las rutas son relativas a la raíz del proyecto (ejecutar desde ahí).
+# =============================================================================
+
+# --- Experimento ---------------------------------------------------------------
+experiment_name: temp_fold2_seed44
+run_dir: runs
+seed: 44
+
+# --- Cuencas (se reemplazan por fold) -----------------------------------------
+train_basin_file: configs/folds/fold_2_train.txt
+validation_basin_file: configs/folds/fold_2_train.txt   # obligatorio para NH; no se usa (validate_every: null)
+test_basin_file: configs/folds/fold_2_test.txt
+
+# --- Periodos (formato DD/MM/YYYY) --------------------------------------------
+# Validación ESPACIAL: train y test usan el mismo periodo; lo que cambia son las cuencas.
+# 1981 queda como calentamiento (365 días de historia antes de la primera predicción).
+# VALIDACIÓN ESPACIO-TEMPORAL (Fase 4, preregistrada): tres tramos de entrenamiento que dejan fuera
+# los años hidrológicos 2016-09-01→2017-08-31 (El Niño costero) y 2022-09-01→2023-08-31 (ciclón Yaku).
+train_start_date: [01/01/1982, 01/09/2017, 01/09/2023]
+train_end_date: [31/08/2016, 31/08/2022, 31/12/2025]
+validation_start_date: 01/01/1982
+validation_end_date: 31/12/2025
+test_start_date: 01/01/1982
+test_end_date: 31/12/2025
+
+# --- Hardware -----------------------------------------------------------------
+device: cuda:0
+num_workers: 0   # entrenar_cv.py usa 0 por defecto (estable en Windows y con 16 GB de RAM)
+
+# --- Validación durante el entrenamiento ----------------------------------------
+validate_every:             # sin validación ni parada temprana: épocas fijas (sin usar las cuencas de prueba)
+metrics:
+- NSE
+- KGE
+- Alpha-NSE
+- Beta-NSE
+- FHV
+- FLV
+- Peak-Timing
+
+# --- Modelo -----------------------------------------------------------------------
+model: cudalstm
+head: regression
+output_activation: linear
+hidden_size: 256
+initial_forget_bias: 3
+output_dropout: 0.4
+
+# --- Entrenamiento ----------------------------------------------------------------
+optimizer: Adam
+loss: NSE
+learning_rate:
+  0: 1.0e-3
+  10: 5.0e-4
+  25: 1.0e-4
+batch_size: 256
+epochs: 30
+clip_gradient_norm: 1
+predict_last_n: 1
+seq_length: 365
+target_noise_std:
+clip_targets_to_zero:
+- flow_obs
+
+# --- Registro -----------------------------------------------------------------------
+log_interval: 5
+log_tensorboard: true
+log_n_figures: 0
+save_weights_every: 5
+save_validation_results: false
+
+# --- Datos ----------------------------------------------------------------------------
+dataset: generic
+data_dir: data/processed/nh
+
+dynamic_inputs:
+- prec_pisco
+- tmin
+- tmax
+- pet_pt
+- srad
+- vprp
+
+target_variables:
+- flow_obs
+
+# Solo atributos disponibles en una cuenca sin aforo (nada calculado con caudal observado
+# ni con flow_sim). log_area y log_reservoir_n los crea src/preparar_neuralhydrology.py.
+static_attributes:
+  # clima (PISCO)
+- p_mean
+- pet_mean
+- aridity
+- p_seasonality
+- high_prec_freq
+- high_prec_dur
+- low_prec_freq
+- low_prec_dur
+  # topografía
+- log_area
+- elev_mean
+- slope_mean
+  # cobertura
+- forest_perc
+- agricul_perc
+- non_forest_perc
+- glacier_perc
+- water_body_perc
+  # geología
+- geol_porosity
+- geol_permeability
+- carbonate_rocks_perc
+  # intervención humana
+- log_reservoir_n

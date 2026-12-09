@@ -1,0 +1,14 @@
+# Dependencias para entrenar E1/E2 en RunPod (plantilla PyTorch).
+# torch y numpy NO van aquí: se usan los de la plantilla (setup_runpod.sh los congela con un archivo
+# de restricciones para que pip no los reemplace; ver el problema de numpy en PROJECT_NOTES.md).
+# NeuralHydrology se instala aparte con --no-deps (setup_runpod.sh).
+pandas>=2.1
+xarray>=2023.6
+netCDF4>=1.6
+ruamel.yaml>=0.17
+scipy>=1.10
+matplotlib>=3.7
+numba>=0.58
+tensorboard>=2.12
+tqdm>=4.65
+h5py>=3.8

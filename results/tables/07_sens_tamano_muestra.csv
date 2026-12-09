@@ -1,0 +1,37 @@
+subset,status,method,correction,median_n_years,n_basins,median_rel_error,median_abs_rel_error,pct_underestimated,n_within_obs_ci95,iqr_log_ratio,vs_similar_cf_wins,vs_similar_cf_losses,vs_similar_cf_p_sign,vs_similar_cf_p_wilcoxon,vs_similar_cf_median_diff_pp,vs_similar_cf_diff_ci95_lo_pp,vs_similar_cf_diff_ci95_hi_pp,vs_nearest_cf_wins,vs_nearest_cf_losses,vs_nearest_cf_p_sign,vs_nearest_cf_p_wilcoxon,vs_nearest_cf_median_diff_pp,vs_nearest_cf_diff_ci95_lo_pp,vs_nearest_cf_diff_ci95_hi_pp
+>=10 valid years,sensitivity,Base LSTM (ensemble),none,20.0,62,-0.3647,0.4789,83.871,18,0.6478,,,,,,,,,,,,,,
+>=10 valid years,sensitivity,Base LSTM (ensemble),"single factor (CV, refit in subset)",20.0,62,-0.0188,0.3542,51.6129,27,0.7358,33.0,29.0,0.7035,0.2133,6.4429,-4.8035,25.0185,37.0,25.0,0.1619,0.1171,8.7601,-4.6206,26.8874
+>=10 valid years,sensitivity,E1 nsepeak (ensemble),none,20.0,62,-0.425,0.4513,85.4839,18,0.8378,,,,,,,,,,,,,,
+>=10 valid years,sensitivity,E1 nsepeak (ensemble),"single factor (CV, refit in subset)",20.0,62,-0.0296,0.4465,51.6129,29,0.8937,,,,,,,,,,,,,,
+>=10 valid years,sensitivity,E2 CMAL mean (ensemble),none,20.0,62,-0.5152,0.5482,87.0968,12,0.7249,,,,,,,,,,,,,,
+>=10 valid years,sensitivity,E2 CMAL mean (ensemble),"single factor (CV, refit in subset)",20.0,62,0.0159,0.3683,46.7742,26,0.7273,,,,,,,,,,,,,,
+>=10 valid years,sensitivity,E2 CMAL median (ensemble),none,20.0,62,-0.5471,0.5708,88.7097,13,0.6544,,,,,,,,,,,,,,
+>=10 valid years,sensitivity,E2 CMAL median (ensemble),"single factor (CV, refit in subset)",20.0,62,0.031,0.36,48.3871,27,0.6722,39.0,23.0,0.0559,0.1887,10.0642,2.8118,19.234,40.0,22.0,0.03,0.0305,18.4172,2.6293,31.6377
+>=10 valid years,sensitivity,Donor: nearest,none,20.0,62,0.5816,0.6834,33.871,16,1.2472,,,,,,,,,,,,,,
+>=10 valid years,sensitivity,Donor: nearest,"single factor (CV, refit in subset)",20.0,62,0.0163,0.5581,48.3871,19,1.2278,,,,,,,,,,,,,,
+>=10 valid years,sensitivity,Donor: most similar,none,20.0,62,0.3215,0.4904,35.4839,22,1.0231,,,,,,,,,,,,,,
+>=10 valid years,sensitivity,Donor: most similar,"single factor (CV, refit in subset)",20.0,62,0.0011,0.4983,50.0,21,1.0511,,,,,,,,,,,,,,
+45 frequency basins (main analysis),sensitivity,Base LSTM (ensemble),none,25.0,45,-0.4161,0.479,88.8889,14,0.6511,,,,,,,,,,,,,,
+45 frequency basins (main analysis),sensitivity,Base LSTM (ensemble),"single factor (CV, refit in subset)",25.0,45,0.022,0.4012,48.8889,20,0.7404,25.0,20.0,0.5515,0.6791,2.2978,-6.2797,14.9556,27.0,18.0,0.2327,0.2765,9.1215,-7.3578,35.4227
+45 frequency basins (main analysis),sensitivity,E1 nsepeak (ensemble),none,25.0,45,-0.4445,0.4531,86.6667,12,0.6777,,,,,,,,,,,,,,
+45 frequency basins (main analysis),sensitivity,E1 nsepeak (ensemble),"single factor (CV, refit in subset)",25.0,45,-0.0448,0.4213,51.1111,20,0.8391,,,,,,,,,,,,,,
+45 frequency basins (main analysis),sensitivity,E2 CMAL mean (ensemble),none,25.0,45,-0.5153,0.5447,86.6667,8,0.6967,,,,,,,,,,,,,,
+45 frequency basins (main analysis),sensitivity,E2 CMAL mean (ensemble),"single factor (CV, refit in subset)",25.0,45,-0.0231,0.3438,53.3333,20,0.7222,,,,,,,,,,,,,,
+45 frequency basins (main analysis),sensitivity,E2 CMAL median (ensemble),none,25.0,45,-0.5641,0.5738,88.8889,10,0.6479,,,,,,,,,,,,,,
+45 frequency basins (main analysis),sensitivity,E2 CMAL median (ensemble),"single factor (CV, refit in subset)",25.0,45,0.0374,0.3055,44.4444,19,0.6948,28.0,17.0,0.1352,0.6955,8.3788,-1.8026,16.6681,29.0,16.0,0.0725,0.1228,14.2247,0.8089,32.7722
+45 frequency basins (main analysis),sensitivity,Donor: nearest,none,25.0,45,0.5906,0.6499,35.5556,11,1.1541,,,,,,,,,,,,,,
+45 frequency basins (main analysis),sensitivity,Donor: nearest,"single factor (CV, refit in subset)",25.0,45,0.0153,0.521,48.8889,14,1.1465,,,,,,,,,,,,,,
+45 frequency basins (main analysis),sensitivity,Donor: most similar,none,25.0,45,0.3326,0.4803,33.3333,15,0.9602,,,,,,,,,,,,,,
+45 frequency basins (main analysis),sensitivity,Donor: most similar,"single factor (CV, refit in subset)",25.0,45,0.0199,0.4884,48.8889,16,0.9775,,,,,,,,,,,,,,
+>=20 valid years,sensitivity,Base LSTM (ensemble),none,29.5,32,-0.4688,0.4899,90.625,8,0.6001,,,,,,,,,,,,,,
+>=20 valid years,sensitivity,Base LSTM (ensemble),"single factor (CV, refit in subset)",29.5,32,0.0096,0.4105,50.0,13,0.7682,17.0,15.0,0.8601,0.832,2.2733,-16.7825,15.6953,19.0,13.0,0.3771,0.2462,12.2875,-9.6047,34.8825
+>=20 valid years,sensitivity,E1 nsepeak (ensemble),none,29.5,32,-0.4303,0.4912,87.5,5,0.6629,,,,,,,,,,,,,,
+>=20 valid years,sensitivity,E1 nsepeak (ensemble),"single factor (CV, refit in subset)",29.5,32,0.0128,0.3606,50.0,18,0.7592,,,,,,,,,,,,,,
+>=20 valid years,sensitivity,E2 CMAL mean (ensemble),none,29.5,32,-0.5366,0.5535,84.375,3,0.7501,,,,,,,,,,,,,,
+>=20 valid years,sensitivity,E2 CMAL mean (ensemble),"single factor (CV, refit in subset)",29.5,32,0.045,0.3047,43.75,16,0.728,,,,,,,,,,,,,,
+>=20 valid years,sensitivity,E2 CMAL median (ensemble),none,29.5,32,-0.5708,0.5804,87.5,6,0.6689,,,,,,,,,,,,,,
+>=20 valid years,sensitivity,E2 CMAL median (ensemble),"single factor (CV, refit in subset)",29.5,32,0.0436,0.2944,46.875,16,0.7112,18.0,14.0,0.5966,0.9485,5.9293,-14.457,13.791,23.0,9.0,0.0201,0.0872,20.9461,6.8596,36.7539
+>=20 valid years,sensitivity,Donor: nearest,none,29.5,32,0.7205,0.7875,31.25,6,1.2964,,,,,,,,,,,,,,
+>=20 valid years,sensitivity,Donor: nearest,"single factor (CV, refit in subset)",29.5,32,0.093,0.5766,43.75,9,1.3499,,,,,,,,,,,,,,
+>=20 valid years,sensitivity,Donor: most similar,none,29.5,32,0.2512,0.4325,31.25,13,0.8029,,,,,,,,,,,,,,
+>=20 valid years,sensitivity,Donor: most similar,"single factor (CV, refit in subset)",29.5,32,0.0727,0.4203,50.0,12,0.9115,,,,,,,,,,,,,,

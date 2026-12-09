@@ -1,0 +1,6 @@
+fold,chosen,n_basins_other_folds,median_rel_error_q100_other_folds[E2 CMAL q0.50 (ensemble)],median_rel_error_q100_other_folds[E2 CMAL q0.75 (ensemble)],median_rel_error_q100_other_folds[E2 CMAL q0.90 (ensemble)]
+0,E2 CMAL q0.90 (ensemble),36,-0.5486,-0.4279,-0.2734
+1,E2 CMAL q0.90 (ensemble),35,-0.5871,-0.4633,-0.3688
+2,E2 CMAL q0.90 (ensemble),37,-0.5331,-0.4396,-0.2896
+3,E2 CMAL q0.90 (ensemble),36,-0.5775,-0.4609,-0.3627
+4,E2 CMAL q0.90 (ensemble),36,-0.5325,-0.4049,-0.2569

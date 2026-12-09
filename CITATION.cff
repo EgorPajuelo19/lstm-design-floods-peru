@@ -1,0 +1,53 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite them as below, and cite the CAMELS-PE dataset."
+title: "Code, configurations, and results for: Does Daily Skill Translate into Design Floods? A Leakage-Free Evaluation of Regional LSTM Networks against Donor Transfer in Ungauged Basins of Peru"
+type: software
+authors:
+  - family-names: "Pajuelo Solis"
+    given-names: "Egor Lelis"
+    affiliation: "School of Civil Engineering, Universidad Nacional de Barranca, Peru"
+version: "1.0.0"
+date-released: "2026-12-08"
+license: MIT
+keywords:
+  - LSTM
+  - ungauged basins
+  - design floods
+  - flood frequency analysis
+  - spatial cross-validation
+  - donor transfer
+  - CAMELS-PE
+  - Peru
+# doi: "10.5281/zenodo.XXXXXXX"   # add the Zenodo DOI of version 1.0.0 after the first release
+references:
+  - type: dataset
+    title: "CAMELS-PE: Catchment Attributes and Meteorology for Large-sample Studies in Peru"
+    version: "2.0"
+    authors:
+      - family-names: "Llauca"
+        given-names: "Harold"
+      - family-names: "Montesinos-Caceres"
+        given-names: "Cristian"
+      - family-names: "Gutierrez-Reynaga"
+        given-names: "Max"
+      - family-names: "Lavado-Casimiro"
+        given-names: "Waldo"
+    publisher:
+      name: "Zenodo"
+    year: 2026
+    doi: "10.5281/zenodo.23890227"
+    license: CC-BY-4.0
+  - type: article
+    title: "CAMELS-PE: Hydrometeorological time series and catchment attributes for 136 catchments in Peru"
+    authors:
+      - family-names: "Llauca"
+        given-names: "Harold"
+      - family-names: "Montesinos-Caceres"
+        given-names: "Cristian"
+      - family-names: "Gutierrez-Reynaga"
+        given-names: "Max"
+      - family-names: "Lavado-Casimiro"
+        given-names: "Waldo"
+    journal: "Earth System Science Data Discussions"
+    year: 2026
+    doi: "10.5194/essd-2026-386"

@@ -1,0 +1,81 @@
+target,target_label,n_basins,attribute,attribute_label,group,spearman_rho,ci95_lo,ci95_hi,p_value,ci95_excludes_0
+KGE_base,"Daily KGE, base LSTM",95,p_mean,Mean precipitation,Climate,0.4001,0.2279,0.5447,0.0001,True
+KGE_base,"Daily KGE, base LSTM",95,pet_mean,Mean PET,Climate,0.261,0.0636,0.4378,0.0106,True
+KGE_base,"Daily KGE, base LSTM",95,aridity,Aridity (PET/P),Climate,-0.3489,-0.4985,-0.1825,0.0005,True
+KGE_base,"Daily KGE, base LSTM",95,p_seasonality,Precip. seasonality,Climate,-0.1815,-0.3696,0.0196,0.0784,False
+KGE_base,"Daily KGE, base LSTM",95,high_prec_freq,High-precip. frequency,Climate,-0.402,-0.5598,-0.2185,0.0001,True
+KGE_base,"Daily KGE, base LSTM",95,high_prec_dur,High-precip. duration,Climate,-0.3471,-0.5154,-0.1624,0.0006,True
+KGE_base,"Daily KGE, base LSTM",95,low_prec_freq,Low-precip. frequency,Climate,-0.4112,-0.5577,-0.2438,0.0,True
+KGE_base,"Daily KGE, base LSTM",95,low_prec_dur,Low-precip. duration,Climate,-0.3133,-0.4722,-0.1386,0.002,True
+KGE_base,"Daily KGE, base LSTM",95,log_area,log10(area),Topography,0.4734,0.2936,0.619,0.0,True
+KGE_base,"Daily KGE, base LSTM",95,elev_mean,Mean elevation,Topography,-0.1687,-0.3657,0.0262,0.1022,False
+KGE_base,"Daily KGE, base LSTM",95,slope_mean,Mean slope,Topography,0.0643,-0.1351,0.2602,0.5357,False
+KGE_base,"Daily KGE, base LSTM",95,forest_perc,Forest (%),Land cover,0.3569,0.1775,0.5268,0.0004,True
+KGE_base,"Daily KGE, base LSTM",95,agricul_perc,Agriculture (%),Land cover,0.1333,-0.0569,0.3052,0.1979,False
+KGE_base,"Daily KGE, base LSTM",95,non_forest_perc,Non-forest veg. (%),Land cover,-0.1992,-0.3849,-0.0092,0.053,True
+KGE_base,"Daily KGE, base LSTM",95,glacier_perc,Glacier (%),Land cover,0.287,0.0961,0.461,0.0048,True
+KGE_base,"Daily KGE, base LSTM",95,water_body_perc,Water bodies (%),Land cover,0.3579,0.1694,0.5238,0.0004,True
+KGE_base,"Daily KGE, base LSTM",95,geol_porosity,Porosity,Geology,0.0219,-0.1841,0.2339,0.8329,False
+KGE_base,"Daily KGE, base LSTM",95,geol_permeability,Permeability,Geology,-0.1533,-0.355,0.0524,0.138,False
+KGE_base,"Daily KGE, base LSTM",95,carbonate_rocks_perc,Carbonate rocks (%),Geology,0.3112,0.1311,0.4845,0.0021,True
+KGE_base,"Daily KGE, base LSTM",95,log_reservoir_n,log10(1 + n reservoirs),Reservoirs,0.4643,0.2809,0.6308,0.0,True
+KGE_E2median,"Daily KGE, E2 median",95,p_mean,Mean precipitation,Climate,0.2722,0.0855,0.4424,0.0076,True
+KGE_E2median,"Daily KGE, E2 median",95,pet_mean,Mean PET,Climate,0.1843,-0.0171,0.3725,0.0738,False
+KGE_E2median,"Daily KGE, E2 median",95,aridity,Aridity (PET/P),Climate,-0.222,-0.3887,-0.0331,0.0306,True
+KGE_E2median,"Daily KGE, E2 median",95,p_seasonality,Precip. seasonality,Climate,-0.1597,-0.3411,0.0299,0.1222,False
+KGE_E2median,"Daily KGE, E2 median",95,high_prec_freq,High-precip. frequency,Climate,-0.291,-0.4606,-0.0997,0.0042,True
+KGE_E2median,"Daily KGE, E2 median",95,high_prec_dur,High-precip. duration,Climate,-0.2288,-0.4013,-0.0361,0.0257,True
+KGE_E2median,"Daily KGE, E2 median",95,low_prec_freq,Low-precip. frequency,Climate,-0.2917,-0.4579,-0.1096,0.0041,True
+KGE_E2median,"Daily KGE, E2 median",95,low_prec_dur,Low-precip. duration,Climate,-0.2053,-0.3779,-0.0103,0.0459,True
+KGE_E2median,"Daily KGE, E2 median",95,log_area,log10(area),Topography,0.4103,0.2331,0.5605,0.0,True
+KGE_E2median,"Daily KGE, E2 median",95,elev_mean,Mean elevation,Topography,-0.1842,-0.3728,0.0166,0.0739,False
+KGE_E2median,"Daily KGE, E2 median",95,slope_mean,Mean slope,Topography,0.1942,-0.0196,0.3908,0.0593,False
+KGE_E2median,"Daily KGE, E2 median",95,forest_perc,Forest (%),Land cover,0.3169,0.1277,0.494,0.0018,True
+KGE_E2median,"Daily KGE, E2 median",95,agricul_perc,Agriculture (%),Land cover,0.1312,-0.0569,0.3272,0.205,False
+KGE_E2median,"Daily KGE, E2 median",95,non_forest_perc,Non-forest veg. (%),Land cover,-0.1296,-0.3276,0.0684,0.2108,False
+KGE_E2median,"Daily KGE, E2 median",95,glacier_perc,Glacier (%),Land cover,0.1924,-0.013,0.373,0.0618,False
+KGE_E2median,"Daily KGE, E2 median",95,water_body_perc,Water bodies (%),Land cover,0.1911,-0.0116,0.3808,0.0636,False
+KGE_E2median,"Daily KGE, E2 median",95,geol_porosity,Porosity,Geology,0.0805,-0.1301,0.2909,0.438,False
+KGE_E2median,"Daily KGE, E2 median",95,geol_permeability,Permeability,Geology,-0.1138,-0.3197,0.083,0.2722,False
+KGE_E2median,"Daily KGE, E2 median",95,carbonate_rocks_perc,Carbonate rocks (%),Geology,0.2638,0.0628,0.4419,0.0098,True
+KGE_E2median,"Daily KGE, E2 median",95,log_reservoir_n,log10(1 + n reservoirs),Reservoirs,0.3754,0.1958,0.5421,0.0002,True
+logQ100ratio_base,"log(Q100 mod/obs), base",45,p_mean,Mean precipitation,Climate,0.2162,-0.0951,0.4865,0.1537,False
+logQ100ratio_base,"log(Q100 mod/obs), base",45,pet_mean,Mean PET,Climate,-0.0058,-0.301,0.2919,0.9699,False
+logQ100ratio_base,"log(Q100 mod/obs), base",45,aridity,Aridity (PET/P),Climate,-0.2518,-0.5147,0.0626,0.0952,False
+logQ100ratio_base,"log(Q100 mod/obs), base",45,p_seasonality,Precip. seasonality,Climate,-0.2515,-0.52,0.084,0.0957,False
+logQ100ratio_base,"log(Q100 mod/obs), base",45,high_prec_freq,High-precip. frequency,Climate,-0.3264,-0.5499,-0.036,0.0287,True
+logQ100ratio_base,"log(Q100 mod/obs), base",45,high_prec_dur,High-precip. duration,Climate,-0.2711,-0.5158,0.0167,0.0716,False
+logQ100ratio_base,"log(Q100 mod/obs), base",45,low_prec_freq,Low-precip. frequency,Climate,-0.313,-0.5677,-0.0097,0.0363,True
+logQ100ratio_base,"log(Q100 mod/obs), base",45,low_prec_dur,Low-precip. duration,Climate,-0.2378,-0.4968,0.0639,0.1157,False
+logQ100ratio_base,"log(Q100 mod/obs), base",45,log_area,log10(area),Topography,0.3382,0.0363,0.5685,0.0231,True
+logQ100ratio_base,"log(Q100 mod/obs), base",45,elev_mean,Mean elevation,Topography,-0.0729,-0.3656,0.2257,0.6343,False
+logQ100ratio_base,"log(Q100 mod/obs), base",45,slope_mean,Mean slope,Topography,0.0668,-0.2581,0.3946,0.6629,False
+logQ100ratio_base,"log(Q100 mod/obs), base",45,forest_perc,Forest (%),Land cover,0.2177,-0.0729,0.479,0.1509,False
+logQ100ratio_base,"log(Q100 mod/obs), base",45,agricul_perc,Agriculture (%),Land cover,0.1746,-0.1499,0.4792,0.2514,False
+logQ100ratio_base,"log(Q100 mod/obs), base",45,non_forest_perc,Non-forest veg. (%),Land cover,-0.0582,-0.3621,0.2702,0.704,False
+logQ100ratio_base,"log(Q100 mod/obs), base",45,glacier_perc,Glacier (%),Land cover,0.2079,-0.0919,0.485,0.1706,False
+logQ100ratio_base,"log(Q100 mod/obs), base",45,water_body_perc,Water bodies (%),Land cover,0.1067,-0.2159,0.3993,0.4853,False
+logQ100ratio_base,"log(Q100 mod/obs), base",45,geol_porosity,Porosity,Geology,0.3495,0.0706,0.592,0.0186,True
+logQ100ratio_base,"log(Q100 mod/obs), base",45,geol_permeability,Permeability,Geology,-0.2124,-0.5019,0.1299,0.1613,False
+logQ100ratio_base,"log(Q100 mod/obs), base",45,carbonate_rocks_perc,Carbonate rocks (%),Geology,0.1171,-0.212,0.4124,0.4438,False
+logQ100ratio_base,"log(Q100 mod/obs), base",45,log_reservoir_n,log10(1 + n reservoirs),Reservoirs,0.2531,-0.0363,0.4956,0.0935,False
+logQ100ratio_E2median,"log(Q100 mod/obs), E2 median",45,p_mean,Mean precipitation,Climate,0.0326,-0.26,0.3248,0.8316,False
+logQ100ratio_E2median,"log(Q100 mod/obs), E2 median",45,pet_mean,Mean PET,Climate,-0.1224,-0.4021,0.1739,0.4231,False
+logQ100ratio_E2median,"log(Q100 mod/obs), E2 median",45,aridity,Aridity (PET/P),Climate,-0.0808,-0.3709,0.2269,0.5979,False
+logQ100ratio_E2median,"log(Q100 mod/obs), E2 median",45,p_seasonality,Precip. seasonality,Climate,-0.0561,-0.3391,0.2342,0.7145,False
+logQ100ratio_E2median,"log(Q100 mod/obs), E2 median",45,high_prec_freq,High-precip. frequency,Climate,-0.2232,-0.4732,0.0445,0.1406,False
+logQ100ratio_E2median,"log(Q100 mod/obs), E2 median",45,high_prec_dur,High-precip. duration,Climate,-0.1855,-0.4635,0.1231,0.2225,False
+logQ100ratio_E2median,"log(Q100 mod/obs), E2 median",45,low_prec_freq,Low-precip. frequency,Climate,-0.1452,-0.4295,0.1597,0.3413,False
+logQ100ratio_E2median,"log(Q100 mod/obs), E2 median",45,low_prec_dur,Low-precip. duration,Climate,-0.0402,-0.3278,0.2647,0.7933,False
+logQ100ratio_E2median,"log(Q100 mod/obs), E2 median",45,log_area,log10(area),Topography,0.2754,-0.0201,0.5169,0.0671,False
+logQ100ratio_E2median,"log(Q100 mod/obs), E2 median",45,elev_mean,Mean elevation,Topography,0.091,-0.1819,0.3574,0.552,False
+logQ100ratio_E2median,"log(Q100 mod/obs), E2 median",45,slope_mean,Mean slope,Topography,0.1397,-0.1937,0.4655,0.3602,False
+logQ100ratio_E2median,"log(Q100 mod/obs), E2 median",45,forest_perc,Forest (%),Land cover,0.0757,-0.2096,0.3564,0.6212,False
+logQ100ratio_E2median,"log(Q100 mod/obs), E2 median",45,agricul_perc,Agriculture (%),Land cover,-0.0548,-0.3578,0.2521,0.7206,False
+logQ100ratio_E2median,"log(Q100 mod/obs), E2 median",45,non_forest_perc,Non-forest veg. (%),Land cover,0.1416,-0.1493,0.435,0.3534,False
+logQ100ratio_E2median,"log(Q100 mod/obs), E2 median",45,glacier_perc,Glacier (%),Land cover,0.3443,0.0574,0.5956,0.0205,True
+logQ100ratio_E2median,"log(Q100 mod/obs), E2 median",45,water_body_perc,Water bodies (%),Land cover,0.3302,0.033,0.5627,0.0268,True
+logQ100ratio_E2median,"log(Q100 mod/obs), E2 median",45,geol_porosity,Porosity,Geology,0.1,-0.2027,0.3938,0.5132,False
+logQ100ratio_E2median,"log(Q100 mod/obs), E2 median",45,geol_permeability,Permeability,Geology,-0.0407,-0.3475,0.2674,0.7906,False
+logQ100ratio_E2median,"log(Q100 mod/obs), E2 median",45,carbonate_rocks_perc,Carbonate rocks (%),Geology,0.0446,-0.2648,0.3621,0.7712,False
+logQ100ratio_E2median,"log(Q100 mod/obs), E2 median",45,log_reservoir_n,log10(1 + n reservoirs),Reservoirs,0.4345,0.1775,0.6541,0.0029,True

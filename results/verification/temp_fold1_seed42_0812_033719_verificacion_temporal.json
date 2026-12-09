@@ -1,0 +1,21 @@
+{
+  "anios_prueba": [
+    [
+      "2016-09-01",
+      "2017-08-31"
+    ],
+    [
+      "2022-09-01",
+      "2023-08-31"
+    ]
+  ],
+  "cuencas": 74,
+  "muestras_entrenamiento": 443460,
+  "primer_dia_objetivo": "1982-01-01",
+  "ultimo_dia_objetivo": "2025-12-31",
+  "dias_de_prueba_presentes_como_entrada": 54020,
+  "objetivos_no_nan_en_prueba": 0,
+  "muestras_con_dia_objetivo_en_prueba": 0,
+  "cuencas_con_fuga": [],
+  "aprobada": true
+}

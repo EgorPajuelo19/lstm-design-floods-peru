@@ -1,0 +1,5 @@
+metric,seeds_mean,seeds_std,ensemble,ensemble_minus_seeds
+NSE,0.289,0.033,0.371,0.082
+KGE,0.408,0.029,0.458,0.05
+PBIAS,0.037,3.301,-1.398,-1.435
+FHV,-16.146,3.834,-20.926,-4.78

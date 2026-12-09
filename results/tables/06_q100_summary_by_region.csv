@@ -1,0 +1,43 @@
+distribution,region,model,n,median_rel_error,pct_underestimated,n_within_obs_ci95
+GEV,Atlantic,Donor: most similar,13,0.089,46.154,4
+GEV,Atlantic,Donor: nearest,13,0.121,46.154,3
+GEV,Atlantic,LSTM ensemble,13,-0.459,92.308,4
+GEV,Atlantic,LSTM seed 42,13,-0.479,92.308,0
+GEV,Atlantic,LSTM seed 43,13,-0.4,92.308,3
+GEV,Atlantic,LSTM seed 44,13,-0.412,69.231,1
+GEV,Atlantic,flow_sim (gauged reference),13,0.02,46.154,13
+GEV,Pacific,Donor: most similar,27,0.501,29.63,9
+GEV,Pacific,Donor: nearest,27,0.745,29.63,7
+GEV,Pacific,LSTM ensemble,27,-0.361,88.889,7
+GEV,Pacific,LSTM seed 42,27,-0.278,66.667,8
+GEV,Pacific,LSTM seed 43,27,-0.371,85.185,8
+GEV,Pacific,LSTM seed 44,27,-0.365,74.074,12
+GEV,Pacific,flow_sim (gauged reference),27,-0.044,62.963,24
+GEV,Titicaca,Donor: most similar,5,0.359,20.0,2
+GEV,Titicaca,Donor: nearest,5,0.573,40.0,1
+GEV,Titicaca,LSTM ensemble,5,-0.257,80.0,3
+GEV,Titicaca,LSTM seed 42,5,-0.287,60.0,1
+GEV,Titicaca,LSTM seed 43,5,-0.199,60.0,1
+GEV,Titicaca,LSTM seed 44,5,-0.3,60.0,1
+GEV,Titicaca,flow_sim (gauged reference),5,-0.134,100.0,5
+Gumbel,Atlantic,Donor: most similar,13,-0.125,69.231,5
+Gumbel,Atlantic,Donor: nearest,13,0.07,46.154,2
+Gumbel,Atlantic,LSTM ensemble,13,-0.481,92.308,2
+Gumbel,Atlantic,LSTM seed 42,13,-0.458,92.308,0
+Gumbel,Atlantic,LSTM seed 43,13,-0.458,84.615,2
+Gumbel,Atlantic,LSTM seed 44,13,-0.448,69.231,1
+Gumbel,Atlantic,flow_sim (gauged reference),13,-0.108,84.615,10
+Gumbel,Pacific,Donor: most similar,27,0.372,33.333,9
+Gumbel,Pacific,Donor: nearest,27,0.488,29.63,5
+Gumbel,Pacific,LSTM ensemble,27,-0.322,81.481,6
+Gumbel,Pacific,LSTM seed 42,27,-0.192,70.37,8
+Gumbel,Pacific,LSTM seed 43,27,-0.309,77.778,8
+Gumbel,Pacific,LSTM seed 44,27,-0.28,77.778,6
+Gumbel,Pacific,flow_sim (gauged reference),27,-0.064,62.963,25
+Gumbel,Titicaca,Donor: most similar,5,1.028,20.0,0
+Gumbel,Titicaca,Donor: nearest,5,0.058,40.0,2
+Gumbel,Titicaca,LSTM ensemble,5,-0.145,60.0,3
+Gumbel,Titicaca,LSTM seed 42,5,0.25,40.0,2
+Gumbel,Titicaca,LSTM seed 43,5,-0.201,60.0,1
+Gumbel,Titicaca,LSTM seed 44,5,0.001,40.0,2
+Gumbel,Titicaca,flow_sim (gauged reference),5,-0.197,80.0,4

@@ -1,0 +1,666 @@
+basin,fold,region,group,KGE_reference,KGE_perturbed,dKGE,Q100_change
+PE_110139,1,Pacific,Rainfall,0.1919,-0.1467,-0.3386,
+PE_110139,1,Pacific,Temperature & energy,0.1919,0.4323,0.2405,
+PE_110139,1,Pacific,Climate attributes,0.1919,-0.3614,-0.5532,
+PE_110139,1,Pacific,Topography,0.1919,0.4797,0.2878,
+PE_110139,1,Pacific,Land cover,0.1919,0.0307,-0.1612,
+PE_110139,1,Pacific,Geology,0.1919,0.3833,0.1914,
+PE_110139,1,Pacific,Reservoirs,0.1919,-0.0396,-0.2315,
+PE_111151,3,Pacific,Rainfall,-0.1224,0.0858,0.2081,-0.5397
+PE_111151,3,Pacific,Temperature & energy,-0.1224,-0.4759,-0.3535,-0.3779
+PE_111151,3,Pacific,Climate attributes,-0.1224,-0.0492,0.0732,-0.4114
+PE_111151,3,Pacific,Topography,-0.1224,-0.2109,-0.0886,0.1851
+PE_111151,3,Pacific,Land cover,-0.1224,-0.1404,-0.018,-0.3043
+PE_111151,3,Pacific,Geology,-0.1224,-0.5182,-0.3958,0.0872
+PE_111151,3,Pacific,Reservoirs,-0.1224,-0.308,-0.1856,0.0765
+PE_1113346,3,Atlantic,Rainfall,0.4758,0.0315,-0.4443,0.2253
+PE_1113346,3,Atlantic,Temperature & energy,0.4758,0.3639,-0.1119,0.2224
+PE_1113346,3,Atlantic,Climate attributes,0.4758,0.5171,0.0412,0.0947
+PE_1113346,3,Atlantic,Topography,0.4758,-0.1229,-0.5987,0.3016
+PE_1113346,3,Atlantic,Land cover,0.4758,0.366,-0.1099,0.0121
+PE_1113346,3,Atlantic,Geology,0.4758,0.45,-0.0258,-0.0402
+PE_1113346,3,Atlantic,Reservoirs,0.4758,0.4157,-0.0601,-0.3175
+PE_1113355,3,Atlantic,Rainfall,0.7261,-0.4044,-1.1305,
+PE_1113355,3,Atlantic,Temperature & energy,0.7261,0.4197,-0.3065,
+PE_1113355,3,Atlantic,Climate attributes,0.7261,0.3646,-0.3615,
+PE_1113355,3,Atlantic,Topography,0.7261,0.2359,-0.4903,
+PE_1113355,3,Atlantic,Land cover,0.7261,0.8243,0.0981,
+PE_1113355,3,Atlantic,Geology,0.7261,0.7391,0.0129,
+PE_1113355,3,Atlantic,Reservoirs,0.7261,0.7383,0.0121,
+PE_113,0,Pacific,Rainfall,0.0389,0.1912,0.1524,
+PE_113,0,Pacific,Temperature & energy,0.0389,0.1575,0.1186,
+PE_113,0,Pacific,Climate attributes,0.0389,-0.0399,-0.0787,
+PE_113,0,Pacific,Topography,0.0389,-1.9261,-1.965,
+PE_113,0,Pacific,Land cover,0.0389,0.5588,0.5199,
+PE_113,0,Pacific,Geology,0.0389,0.2881,0.2492,
+PE_113,0,Pacific,Reservoirs,0.0389,0.2271,0.1882,
+PE_117059,2,Titicaca,Rainfall,-1.0574,-1.041,0.0164,-0.2763
+PE_117059,2,Titicaca,Temperature & energy,-1.0574,-0.9499,0.1075,-0.3267
+PE_117059,2,Titicaca,Climate attributes,-1.0574,-6.2855,-5.2282,2.9075
+PE_117059,2,Titicaca,Topography,-1.0574,-0.9761,0.0812,-0.2143
+PE_117059,2,Titicaca,Land cover,-1.0574,-0.1434,0.9139,-0.7514
+PE_117059,2,Titicaca,Geology,-1.0574,-0.578,0.4793,-0.3172
+PE_117059,2,Titicaca,Reservoirs,-1.0574,-1.0574,0.0,0.0
+PE_117060,2,Titicaca,Rainfall,0.347,0.465,0.118,
+PE_117060,2,Titicaca,Temperature & energy,0.347,-0.3129,-0.6599,
+PE_117060,2,Titicaca,Climate attributes,0.347,-1.5834,-1.9304,
+PE_117060,2,Titicaca,Topography,0.347,0.5716,0.2246,
+PE_117060,2,Titicaca,Land cover,0.347,-0.1725,-0.5195,
+PE_117060,2,Titicaca,Geology,0.347,0.4859,0.1389,
+PE_117060,2,Titicaca,Reservoirs,0.347,0.2981,-0.0489,
+PE_200907,2,Pacific,Rainfall,0.7298,-0.1449,-0.8747,-0.2995
+PE_200907,2,Pacific,Temperature & energy,0.7298,0.5111,-0.2187,-0.1073
+PE_200907,2,Pacific,Climate attributes,0.7298,0.5042,-0.2256,-0.3106
+PE_200907,2,Pacific,Topography,0.7298,0.7409,0.0111,0.0067
+PE_200907,2,Pacific,Land cover,0.7298,0.6843,-0.0455,0.073
+PE_200907,2,Pacific,Geology,0.7298,0.8072,0.0774,0.0078
+PE_200907,2,Pacific,Reservoirs,0.7298,0.7195,-0.0103,-0.1242
+PE_201201,2,Pacific,Rainfall,0.4921,-0.1422,-0.6343,-0.1239
+PE_201201,2,Pacific,Temperature & energy,0.4921,0.0265,-0.4656,-0.3646
+PE_201201,2,Pacific,Climate attributes,0.4921,0.265,-0.2271,-0.4029
+PE_201201,2,Pacific,Topography,0.4921,0.3893,-0.1028,-0.2172
+PE_201201,2,Pacific,Land cover,0.4921,0.5964,0.1043,0.3592
+PE_201201,2,Pacific,Geology,0.4921,0.4564,-0.0357,0.0227
+PE_201201,2,Pacific,Reservoirs,0.4921,0.4921,0.0,0.0
+PE_201204,2,Pacific,Rainfall,0.4185,0.1063,-0.3122,-0.477
+PE_201204,2,Pacific,Temperature & energy,0.4185,0.3793,-0.0392,-0.0859
+PE_201204,2,Pacific,Climate attributes,0.4185,0.3888,-0.0297,-0.2004
+PE_201204,2,Pacific,Topography,0.4185,0.2268,-0.1917,-0.0173
+PE_201204,2,Pacific,Land cover,0.4185,0.2307,-0.1878,-0.0073
+PE_201204,2,Pacific,Geology,0.4185,0.4154,-0.0032,-0.0233
+PE_201204,2,Pacific,Reservoirs,0.4185,0.3861,-0.0324,-0.2023
+PE_202906,1,Pacific,Rainfall,0.634,-0.1776,-0.8116,-0.527
+PE_202906,1,Pacific,Temperature & energy,0.634,0.1097,-0.5243,-0.3011
+PE_202906,1,Pacific,Climate attributes,0.634,0.6915,0.0575,0.18
+PE_202906,1,Pacific,Topography,0.634,0.468,-0.1661,0.0376
+PE_202906,1,Pacific,Land cover,0.634,0.2879,-0.3462,-0.4157
+PE_202906,1,Pacific,Geology,0.634,0.5706,-0.0635,-0.116
+PE_202906,1,Pacific,Reservoirs,0.634,0.3494,-0.2847,0.4029
+PE_203501,0,Pacific,Rainfall,0.634,0.049,-0.585,
+PE_203501,0,Pacific,Temperature & energy,0.634,-0.334,-0.9681,
+PE_203501,0,Pacific,Climate attributes,0.634,0.0902,-0.5438,
+PE_203501,0,Pacific,Topography,0.634,0.3311,-0.3029,
+PE_203501,0,Pacific,Land cover,0.634,0.6183,-0.0157,
+PE_203501,0,Pacific,Geology,0.634,0.5509,-0.0831,
+PE_203501,0,Pacific,Reservoirs,0.634,0.3918,-0.2423,
+PE_204504,4,Pacific,Rainfall,0.6424,-0.2054,-0.8478,-0.6394
+PE_204504,4,Pacific,Temperature & energy,0.6424,-0.2254,-0.8678,-0.7152
+PE_204504,4,Pacific,Climate attributes,0.6424,-0.0565,-0.6989,-0.5548
+PE_204504,4,Pacific,Topography,0.6424,0.6436,0.0011,-0.0377
+PE_204504,4,Pacific,Land cover,0.6424,0.5036,-0.1389,-0.1069
+PE_204504,4,Pacific,Geology,0.6424,0.1629,-0.4796,-0.5991
+PE_204504,4,Pacific,Reservoirs,0.6424,0.6424,0.0,0.0
+PE_204804,4,Pacific,Rainfall,0.2676,0.2125,-0.0551,0.2118
+PE_204804,4,Pacific,Temperature & energy,0.2676,-0.2743,-0.542,-0.7774
+PE_204804,4,Pacific,Climate attributes,0.2676,0.1761,-0.0916,0.614
+PE_204804,4,Pacific,Topography,0.2676,0.2353,-0.0323,-0.4042
+PE_204804,4,Pacific,Land cover,0.2676,0.0821,-0.1855,0.5857
+PE_204804,4,Pacific,Geology,0.2676,0.0613,-0.2063,-0.5991
+PE_204804,4,Pacific,Reservoirs,0.2676,0.1951,-0.0726,-0.406
+PE_210006,1,Atlantic,Rainfall,0.7657,0.5202,-0.2455,
+PE_210006,1,Atlantic,Temperature & energy,0.7657,0.4504,-0.3153,
+PE_210006,1,Atlantic,Climate attributes,0.7657,0.7396,-0.0261,
+PE_210006,1,Atlantic,Topography,0.7657,0.7149,-0.0508,
+PE_210006,1,Atlantic,Land cover,0.7657,0.7778,0.0121,
+PE_210006,1,Atlantic,Geology,0.7657,0.754,-0.0117,
+PE_210006,1,Atlantic,Reservoirs,0.7657,0.6931,-0.0726,
+PE_210201,0,Titicaca,Rainfall,0.141,-0.0027,-0.1437,-0.8142
+PE_210201,0,Titicaca,Temperature & energy,0.141,-0.0645,-0.2055,-0.6659
+PE_210201,0,Titicaca,Climate attributes,0.141,-1.1356,-1.2766,0.0496
+PE_210201,0,Titicaca,Topography,0.141,0.3867,0.2457,-0.4274
+PE_210201,0,Titicaca,Land cover,0.141,0.0685,-0.0725,-0.3058
+PE_210201,0,Titicaca,Geology,0.141,-0.405,-0.546,0.1457
+PE_210201,0,Titicaca,Reservoirs,0.141,0.141,0.0,0.0
+PE_210301,1,Titicaca,Rainfall,-0.4469,-0.1432,0.3037,-0.7949
+PE_210301,1,Titicaca,Temperature & energy,-0.4469,0.086,0.533,-0.8397
+PE_210301,1,Titicaca,Climate attributes,-0.4469,-5.6088,-5.1619,-0.1111
+PE_210301,1,Titicaca,Topography,-0.4469,0.4686,0.9156,-0.3306
+PE_210301,1,Titicaca,Land cover,-0.4469,0.3191,0.766,-0.3023
+PE_210301,1,Titicaca,Geology,-0.4469,0.5777,1.0246,0.0195
+PE_210301,1,Titicaca,Reservoirs,-0.4469,0.6181,1.065,-0.4198
+PE_210405,4,Titicaca,Rainfall,0.2653,-0.3663,-0.6316,
+PE_210405,4,Titicaca,Temperature & energy,0.2653,-0.1443,-0.4096,
+PE_210405,4,Titicaca,Climate attributes,0.2653,0.5142,0.2489,
+PE_210405,4,Titicaca,Topography,0.2653,-0.0218,-0.2871,
+PE_210405,4,Titicaca,Land cover,0.2653,0.1512,-0.1141,
+PE_210405,4,Titicaca,Geology,0.2653,0.1374,-0.1279,
+PE_210405,4,Titicaca,Reservoirs,0.2653,0.2653,0.0,
+PE_211001,4,Pacific,Rainfall,0.2079,-0.2766,-0.4846,-0.388
+PE_211001,4,Pacific,Temperature & energy,0.2079,-0.14,-0.3479,-0.7292
+PE_211001,4,Pacific,Climate attributes,0.2079,-0.1564,-0.3643,-0.7849
+PE_211001,4,Pacific,Topography,0.2079,0.3773,0.1693,-0.087
+PE_211001,4,Pacific,Land cover,0.2079,-0.3782,-0.5861,0.2981
+PE_211001,4,Pacific,Geology,0.2079,0.2176,0.0097,0.2677
+PE_211001,4,Pacific,Reservoirs,0.2079,0.2079,0.0,0.0
+PE_211408,1,Pacific,Rainfall,-0.4963,-0.4472,0.0491,-0.244
+PE_211408,1,Pacific,Temperature & energy,-0.4963,-0.3671,0.1292,-0.1122
+PE_211408,1,Pacific,Climate attributes,-0.4963,0.2267,0.7229,-0.1823
+PE_211408,1,Pacific,Topography,-0.4963,-0.301,0.1953,-0.0447
+PE_211408,1,Pacific,Land cover,-0.4963,0.2203,0.7166,-0.5603
+PE_211408,1,Pacific,Geology,-0.4963,-0.5496,-0.0533,0.0692
+PE_211408,1,Pacific,Reservoirs,-0.4963,-0.6678,-0.1715,0.0609
+PE_212500,3,Pacific,Rainfall,-3.6298,-0.7617,2.8682,-0.6916
+PE_212500,3,Pacific,Temperature & energy,-3.6298,-3.4525,0.1773,-0.072
+PE_212500,3,Pacific,Climate attributes,-3.6298,-2.9567,0.6731,-0.0736
+PE_212500,3,Pacific,Topography,-3.6298,-6.0003,-2.3705,0.182
+PE_212500,3,Pacific,Land cover,-3.6298,-3.7357,-0.1059,-0.3066
+PE_212500,3,Pacific,Geology,-3.6298,-8.305,-4.6751,-0.0664
+PE_212500,3,Pacific,Reservoirs,-3.6298,-4.0094,-0.3795,0.0293
+PE_212600,1,Atlantic,Rainfall,0.652,0.278,-0.374,
+PE_212600,1,Atlantic,Temperature & energy,0.652,0.378,-0.274,
+PE_212600,1,Atlantic,Climate attributes,0.652,0.4641,-0.1879,
+PE_212600,1,Atlantic,Topography,0.652,0.6763,0.0243,
+PE_212600,1,Atlantic,Land cover,0.652,0.6623,0.0103,
+PE_212600,1,Atlantic,Geology,0.652,0.6402,-0.0118,
+PE_212600,1,Atlantic,Reservoirs,0.652,0.652,0.0,
+PE_212700,3,Pacific,Rainfall,0.5871,0.042,-0.5451,
+PE_212700,3,Pacific,Temperature & energy,0.5871,0.0572,-0.5299,
+PE_212700,3,Pacific,Climate attributes,0.5871,0.0637,-0.5234,
+PE_212700,3,Pacific,Topography,0.5871,0.3771,-0.21,
+PE_212700,3,Pacific,Land cover,0.5871,0.4872,-0.0999,
+PE_212700,3,Pacific,Geology,0.5871,0.4272,-0.1598,
+PE_212700,3,Pacific,Reservoirs,0.5871,0.5761,-0.011,
+PE_212900,0,Pacific,Rainfall,0.4995,0.0214,-0.4781,-0.6081
+PE_212900,0,Pacific,Temperature & energy,0.4995,-0.0205,-0.5199,-0.4406
+PE_212900,0,Pacific,Climate attributes,0.4995,0.4591,-0.0404,-0.4771
+PE_212900,0,Pacific,Topography,0.4995,0.5467,0.0473,-0.0161
+PE_212900,0,Pacific,Land cover,0.4995,0.5223,0.0228,-0.1474
+PE_212900,0,Pacific,Geology,0.4995,0.581,0.0816,-0.1846
+PE_212900,0,Pacific,Reservoirs,0.4995,0.4995,0.0,0.0
+PE_213403,4,Pacific,Rainfall,0.6741,0.3842,-0.2899,-0.036
+PE_213403,4,Pacific,Temperature & energy,0.6741,0.6139,-0.0602,0.0467
+PE_213403,4,Pacific,Climate attributes,0.6741,0.5475,-0.1266,-0.1743
+PE_213403,4,Pacific,Topography,0.6741,0.5654,-0.1087,0.0747
+PE_213403,4,Pacific,Land cover,0.6741,0.5269,-0.1472,-0.2846
+PE_213403,4,Pacific,Geology,0.6741,0.6463,-0.0278,0.03
+PE_213403,4,Pacific,Reservoirs,0.6741,0.5991,-0.075,-0.0499
+PE_213500,0,Pacific,Rainfall,0.2469,-0.0109,-0.2577,0.6193
+PE_213500,0,Pacific,Temperature & energy,0.2469,-0.1782,-0.4251,0.6661
+PE_213500,0,Pacific,Climate attributes,0.2469,0.2412,-0.0057,0.2843
+PE_213500,0,Pacific,Topography,0.2469,-1.6649,-1.9118,1.019
+PE_213500,0,Pacific,Land cover,0.2469,0.3369,0.09,-0.0622
+PE_213500,0,Pacific,Geology,0.2469,0.403,0.1561,0.2698
+PE_213500,0,Pacific,Reservoirs,0.2469,0.2469,0.0,0.0
+PE_213504,0,Pacific,Rainfall,0.0103,0.223,0.2126,
+PE_213504,0,Pacific,Temperature & energy,0.0103,0.0337,0.0233,
+PE_213504,0,Pacific,Climate attributes,0.0103,0.0128,0.0024,
+PE_213504,0,Pacific,Topography,0.0103,-0.7176,-0.728,
+PE_213504,0,Pacific,Land cover,0.0103,-0.0309,-0.0412,
+PE_213504,0,Pacific,Geology,0.0103,0.0471,0.0368,
+PE_213504,0,Pacific,Reservoirs,0.0103,0.1974,0.1871,
+PE_213600,2,Pacific,Rainfall,0.1244,-0.2866,-0.411,
+PE_213600,2,Pacific,Temperature & energy,0.1244,0.0688,-0.0556,
+PE_213600,2,Pacific,Climate attributes,0.1244,-0.0929,-0.2172,
+PE_213600,2,Pacific,Topography,0.1244,-0.2403,-0.3647,
+PE_213600,2,Pacific,Land cover,0.1244,-0.0866,-0.211,
+PE_213600,2,Pacific,Geology,0.1244,0.1154,-0.0089,
+PE_213600,2,Pacific,Reservoirs,0.1244,0.1244,0.0,
+PE_220201,0,Atlantic,Rainfall,0.6672,-0.306,-0.9732,
+PE_220201,0,Atlantic,Temperature & energy,0.6672,0.2611,-0.406,
+PE_220201,0,Atlantic,Climate attributes,0.6672,0.5818,-0.0853,
+PE_220201,0,Atlantic,Topography,0.6672,0.5803,-0.0869,
+PE_220201,0,Atlantic,Land cover,0.6672,0.5281,-0.1391,
+PE_220201,0,Atlantic,Geology,0.6672,0.6528,-0.0144,
+PE_220201,0,Atlantic,Reservoirs,0.6672,0.6507,-0.0165,
+PE_220205,0,Atlantic,Rainfall,0.5389,-0.1321,-0.6711,-0.4275
+PE_220205,0,Atlantic,Temperature & energy,0.5389,0.1814,-0.3575,-0.2157
+PE_220205,0,Atlantic,Climate attributes,0.5389,0.3499,-0.189,-0.0655
+PE_220205,0,Atlantic,Topography,0.5389,0.4647,-0.0743,0.3141
+PE_220205,0,Atlantic,Land cover,0.5389,0.5305,-0.0084,0.0866
+PE_220205,0,Atlantic,Geology,0.5389,0.3722,-0.1667,-0.1488
+PE_220205,0,Atlantic,Reservoirs,0.5389,0.5754,0.0365,0.0678
+PE_220206,0,Atlantic,Rainfall,0.5825,-0.0416,-0.6241,
+PE_220206,0,Atlantic,Temperature & energy,0.5825,0.2724,-0.3101,
+PE_220206,0,Atlantic,Climate attributes,0.5825,0.6047,0.0221,
+PE_220206,0,Atlantic,Topography,0.5825,0.7344,0.1518,
+PE_220206,0,Atlantic,Land cover,0.5825,0.5038,-0.0787,
+PE_220206,0,Atlantic,Geology,0.5825,0.7606,0.178,
+PE_220206,0,Atlantic,Reservoirs,0.5825,0.6264,0.0439,
+PE_220213,0,Atlantic,Rainfall,0.1178,0.0945,-0.0233,
+PE_220213,0,Atlantic,Temperature & energy,0.1178,0.2469,0.1291,
+PE_220213,0,Atlantic,Climate attributes,0.1178,0.1703,0.0525,
+PE_220213,0,Atlantic,Topography,0.1178,-0.0597,-0.1775,
+PE_220213,0,Atlantic,Land cover,0.1178,0.1128,-0.005,
+PE_220213,0,Atlantic,Geology,0.1178,-0.2057,-0.3234,
+PE_220213,0,Atlantic,Reservoirs,0.1178,0.2934,0.1757,
+PE_220405,0,Atlantic,Rainfall,0.4942,-0.0053,-0.4995,
+PE_220405,0,Atlantic,Temperature & energy,0.4942,0.3707,-0.1236,
+PE_220405,0,Atlantic,Climate attributes,0.4942,-0.0379,-0.5321,
+PE_220405,0,Atlantic,Topography,0.4942,0.5074,0.0132,
+PE_220405,0,Atlantic,Land cover,0.4942,0.4589,-0.0354,
+PE_220405,0,Atlantic,Geology,0.4942,0.4358,-0.0585,
+PE_220405,0,Atlantic,Reservoirs,0.4942,0.4851,-0.0092,
+PE_221106,0,Atlantic,Rainfall,0.4314,-0.025,-0.4563,-0.1747
+PE_221106,0,Atlantic,Temperature & energy,0.4314,0.2425,-0.1889,0.1597
+PE_221106,0,Atlantic,Climate attributes,0.4314,0.531,0.0996,0.2029
+PE_221106,0,Atlantic,Topography,0.4314,0.4166,-0.0147,-0.112
+PE_221106,0,Atlantic,Land cover,0.4314,0.3611,-0.0703,0.1001
+PE_221106,0,Atlantic,Geology,0.4314,0.5927,0.1613,0.0236
+PE_221106,0,Atlantic,Reservoirs,0.4314,0.4314,0.0,0.0
+PE_221309,1,Atlantic,Rainfall,0.1968,0.2501,0.0533,
+PE_221309,1,Atlantic,Temperature & energy,0.1968,0.0562,-0.1406,
+PE_221309,1,Atlantic,Climate attributes,0.1968,0.2607,0.0639,
+PE_221309,1,Atlantic,Topography,0.1968,0.5449,0.3482,
+PE_221309,1,Atlantic,Land cover,0.1968,0.4936,0.2968,
+PE_221309,1,Atlantic,Geology,0.1968,0.0976,-0.0992,
+PE_221309,1,Atlantic,Reservoirs,0.1968,0.0456,-0.1511,
+PE_221501,3,Atlantic,Rainfall,0.5258,0.3686,-0.1572,
+PE_221501,3,Atlantic,Temperature & energy,0.5258,0.4012,-0.1246,
+PE_221501,3,Atlantic,Climate attributes,0.5258,0.5007,-0.0252,
+PE_221501,3,Atlantic,Topography,0.5258,0.4838,-0.0421,
+PE_221501,3,Atlantic,Land cover,0.5258,0.5034,-0.0225,
+PE_221501,3,Atlantic,Geology,0.5258,0.7059,0.1801,
+PE_221501,3,Atlantic,Reservoirs,0.5258,0.5258,0.0,
+PE_221811,1,Atlantic,Rainfall,0.4541,0.143,-0.3111,
+PE_221811,1,Atlantic,Temperature & energy,0.4541,0.4172,-0.0369,
+PE_221811,1,Atlantic,Climate attributes,0.4541,-2.5658,-3.0199,
+PE_221811,1,Atlantic,Topography,0.4541,0.3695,-0.0846,
+PE_221811,1,Atlantic,Land cover,0.4541,0.4655,0.0113,
+PE_221811,1,Atlantic,Geology,0.4541,0.7745,0.3204,
+PE_221811,1,Atlantic,Reservoirs,0.4541,0.4541,0.0,
+PE_230002,1,Atlantic,Rainfall,0.8463,-0.2893,-1.1356,
+PE_230002,1,Atlantic,Temperature & energy,0.8463,0.7835,-0.0628,
+PE_230002,1,Atlantic,Climate attributes,0.8463,0.4414,-0.4049,
+PE_230002,1,Atlantic,Topography,0.8463,0.527,-0.3193,
+PE_230002,1,Atlantic,Land cover,0.8463,0.4056,-0.4407,
+PE_230002,1,Atlantic,Geology,0.8463,0.3014,-0.5449,
+PE_230002,1,Atlantic,Reservoirs,0.8463,0.8463,0.0,
+PE_230601,1,Atlantic,Rainfall,0.8203,0.7244,-0.0959,-0.0242
+PE_230601,1,Atlantic,Temperature & energy,0.8203,0.3812,-0.4391,-0.3917
+PE_230601,1,Atlantic,Climate attributes,0.8203,0.5475,-0.2727,-0.4238
+PE_230601,1,Atlantic,Topography,0.8203,0.8311,0.0109,-0.0784
+PE_230601,1,Atlantic,Land cover,0.8203,0.8468,0.0266,0.133
+PE_230601,1,Atlantic,Geology,0.8203,0.7644,-0.0559,-0.1728
+PE_230601,1,Atlantic,Reservoirs,0.8203,0.4125,-0.4077,0.4926
+PE_230712,1,Pacific,Rainfall,-0.3078,-0.4565,-0.1487,-0.6157
+PE_230712,1,Pacific,Temperature & energy,-0.3078,-0.3938,-0.086,0.8014
+PE_230712,1,Pacific,Climate attributes,-0.3078,-0.3905,-0.0826,-0.0776
+PE_230712,1,Pacific,Topography,-0.3078,-0.1211,0.1868,0.2743
+PE_230712,1,Pacific,Land cover,-0.3078,-0.3156,-0.0078,0.3236
+PE_230712,1,Pacific,Geology,-0.3078,-0.2703,0.0375,0.196
+PE_230712,1,Pacific,Reservoirs,-0.3078,-0.3078,0.0,0.0
+PE_230715,1,Atlantic,Rainfall,0.8201,0.6084,-0.2117,-0.1005
+PE_230715,1,Atlantic,Temperature & energy,0.8201,0.4496,-0.3705,-0.2259
+PE_230715,1,Atlantic,Climate attributes,0.8201,0.8181,-0.002,0.0191
+PE_230715,1,Atlantic,Topography,0.8201,0.7518,-0.0683,-0.0104
+PE_230715,1,Atlantic,Land cover,0.8201,0.4528,-0.3673,-0.0463
+PE_230715,1,Atlantic,Geology,0.8201,0.7559,-0.0642,-0.0122
+PE_230715,1,Atlantic,Reservoirs,0.8201,0.4987,-0.3214,0.5224
+PE_231101,3,Atlantic,Rainfall,0.4341,0.2824,-0.1517,-0.0377
+PE_231101,3,Atlantic,Temperature & energy,0.4341,0.5766,0.1425,-0.0931
+PE_231101,3,Atlantic,Climate attributes,0.4341,0.3509,-0.0832,-0.1241
+PE_231101,3,Atlantic,Topography,0.4341,0.3875,-0.0466,-0.0722
+PE_231101,3,Atlantic,Land cover,0.4341,0.6614,0.2273,0.1104
+PE_231101,3,Atlantic,Geology,0.4341,0.4574,0.0233,-0.011
+PE_231101,3,Atlantic,Reservoirs,0.4341,0.4341,0.0,0.0
+PE_231201,2,Atlantic,Rainfall,0.226,0.225,-0.001,
+PE_231201,2,Atlantic,Temperature & energy,0.226,0.1933,-0.0327,
+PE_231201,2,Atlantic,Climate attributes,0.226,-0.1137,-0.3397,
+PE_231201,2,Atlantic,Topography,0.226,0.2177,-0.0083,
+PE_231201,2,Atlantic,Land cover,0.226,0.3176,0.0916,
+PE_231201,2,Atlantic,Geology,0.226,0.1818,-0.0442,
+PE_231201,2,Atlantic,Reservoirs,0.226,0.1931,-0.0329,
+PE_250405,2,Atlantic,Rainfall,0.2955,-0.4316,-0.7271,-0.8739
+PE_250405,2,Atlantic,Temperature & energy,0.2955,-0.2282,-0.5237,-0.6661
+PE_250405,2,Atlantic,Climate attributes,0.2955,0.795,0.4995,-0.06
+PE_250405,2,Atlantic,Topography,0.2955,0.0665,-0.229,-0.3283
+PE_250405,2,Atlantic,Land cover,0.2955,-0.3201,-0.6156,-0.918
+PE_250405,2,Atlantic,Geology,0.2955,0.5192,0.2237,-0.1486
+PE_250405,2,Atlantic,Reservoirs,0.2955,0.3567,0.0612,-0.0046
+PE_250501,3,Atlantic,Rainfall,0.3884,0.1612,-0.2272,-0.0495
+PE_250501,3,Atlantic,Temperature & energy,0.3884,0.2912,-0.0972,0.0398
+PE_250501,3,Atlantic,Climate attributes,0.3884,0.4192,0.0308,0.2067
+PE_250501,3,Atlantic,Topography,0.3884,0.3981,0.0097,-0.0438
+PE_250501,3,Atlantic,Land cover,0.3884,0.3193,-0.0691,-0.1652
+PE_250501,3,Atlantic,Geology,0.3884,0.2623,-0.1261,0.4729
+PE_250501,3,Atlantic,Reservoirs,0.3884,0.3798,-0.0086,0.0948
+PE_251001,4,Atlantic,Rainfall,0.7053,0.6758,-0.0295,
+PE_251001,4,Atlantic,Temperature & energy,0.7053,0.6492,-0.0562,
+PE_251001,4,Atlantic,Climate attributes,0.7053,0.1458,-0.5595,
+PE_251001,4,Atlantic,Topography,0.7053,-0.18,-0.8853,
+PE_251001,4,Atlantic,Land cover,0.7053,0.7091,0.0038,
+PE_251001,4,Atlantic,Geology,0.7053,0.1079,-0.5974,
+PE_251001,4,Atlantic,Reservoirs,0.7053,0.0185,-0.6869,
+PE_270503,0,Titicaca,Rainfall,-1.6171,-1.4769,0.1402,-0.0162
+PE_270503,0,Titicaca,Temperature & energy,-1.6171,-1.5412,0.0759,-0.0888
+PE_270503,0,Titicaca,Climate attributes,-1.6171,-2.3271,-0.71,-0.3008
+PE_270503,0,Titicaca,Topography,-1.6171,-0.0908,1.5263,-0.2319
+PE_270503,0,Titicaca,Land cover,-1.6171,-2.1245,-0.5074,-0.0705
+PE_270503,0,Titicaca,Geology,-1.6171,-1.747,-0.1299,0.4088
+PE_270503,0,Titicaca,Reservoirs,-1.6171,-1.6171,0.0,0.0
+PE_472191AC,0,Pacific,Rainfall,0.7313,0.4609,-0.2704,0.0187
+PE_472191AC,0,Pacific,Temperature & energy,0.7313,-0.1465,-0.8778,-0.5778
+PE_472191AC,0,Pacific,Climate attributes,0.7313,0.5585,-0.1728,-0.1511
+PE_472191AC,0,Pacific,Topography,0.7313,0.6987,-0.0326,-0.186
+PE_472191AC,0,Pacific,Land cover,0.7313,0.7348,0.0035,-0.196
+PE_472191AC,0,Pacific,Geology,0.7313,0.3652,-0.3662,-0.5114
+PE_472191AC,0,Pacific,Reservoirs,0.7313,-0.0156,-0.7469,0.4741
+PE_472210B6,0,Atlantic,Rainfall,0.4498,0.0624,-0.3874,
+PE_472210B6,0,Atlantic,Temperature & energy,0.4498,0.2058,-0.244,
+PE_472210B6,0,Atlantic,Climate attributes,0.4498,0.4542,0.0044,
+PE_472210B6,0,Atlantic,Topography,0.4498,0.335,-0.1148,
+PE_472210B6,0,Atlantic,Land cover,0.4498,0.501,0.0512,
+PE_472210B6,0,Atlantic,Geology,0.4498,0.4151,-0.0347,
+PE_472210B6,0,Atlantic,Reservoirs,0.4498,0.1551,-0.2947,
+PE_4722F344,0,Pacific,Rainfall,0.2861,-0.0541,-0.3402,-0.7341
+PE_4722F344,0,Pacific,Temperature & energy,0.2861,-0.3323,-0.6184,-0.751
+PE_4722F344,0,Pacific,Climate attributes,0.2861,0.262,-0.0241,-0.0309
+PE_4722F344,0,Pacific,Topography,0.2861,0.218,-0.0681,0.3747
+PE_4722F344,0,Pacific,Land cover,0.2861,0.5744,0.2883,0.9407
+PE_4722F344,0,Pacific,Geology,0.2861,0.4718,0.1857,0.5294
+PE_4722F344,0,Pacific,Reservoirs,0.2861,0.4629,0.1768,0.6556
+PE_4724966C,1,Pacific,Rainfall,0.3921,0.442,0.0498,-0.1167
+PE_4724966C,1,Pacific,Temperature & energy,0.3921,0.4951,0.103,-0.1628
+PE_4724966C,1,Pacific,Climate attributes,0.3921,-2.3654,-2.7576,1.3164
+PE_4724966C,1,Pacific,Topography,0.3921,0.3276,-0.0645,0.0786
+PE_4724966C,1,Pacific,Land cover,0.3921,0.4059,0.0138,0.0454
+PE_4724966C,1,Pacific,Geology,0.3921,0.306,-0.0861,0.0245
+PE_4724966C,1,Pacific,Reservoirs,0.3921,0.2822,-0.1099,0.0252
+PE_4724A3F6,1,Pacific,Rainfall,0.8079,-0.0433,-0.8512,0.1721
+PE_4724A3F6,1,Pacific,Temperature & energy,0.8079,0.4614,-0.3465,0.1695
+PE_4724A3F6,1,Pacific,Climate attributes,0.8079,0.1825,-0.6254,-0.2305
+PE_4724A3F6,1,Pacific,Topography,0.8079,0.8118,0.0038,-0.0533
+PE_4724A3F6,1,Pacific,Land cover,0.8079,0.8131,0.0052,-0.0403
+PE_4724A3F6,1,Pacific,Geology,0.8079,0.7976,-0.0103,-0.2605
+PE_4724A3F6,1,Pacific,Reservoirs,0.8079,0.6124,-0.1955,-0.1079
+PE_4724D566,2,Pacific,Rainfall,0.4232,0.2558,-0.1674,0.0891
+PE_4724D566,2,Pacific,Temperature & energy,0.4232,0.4549,0.0317,-0.0941
+PE_4724D566,2,Pacific,Climate attributes,0.4232,0.2113,-0.212,-0.4845
+PE_4724D566,2,Pacific,Topography,0.4232,0.5943,0.171,0.2962
+PE_4724D566,2,Pacific,Land cover,0.4232,0.4279,0.0047,0.0088
+PE_4724D566,2,Pacific,Geology,0.4232,0.7368,0.3136,0.6945
+PE_4724D566,2,Pacific,Reservoirs,0.4232,0.4232,0.0,0.0
+PE_472501F4,0,Atlantic,Rainfall,0.7099,0.1744,-0.5355,
+PE_472501F4,0,Atlantic,Temperature & energy,0.7099,0.4244,-0.2855,
+PE_472501F4,0,Atlantic,Climate attributes,0.7099,0.2193,-0.4906,
+PE_472501F4,0,Atlantic,Topography,0.7099,0.4121,-0.2979,
+PE_472501F4,0,Atlantic,Land cover,0.7099,0.8569,0.1469,
+PE_472501F4,0,Atlantic,Geology,0.7099,0.4086,-0.3013,
+PE_472501F4,0,Atlantic,Reservoirs,0.7099,0.8168,0.1069,
+PE_47251282,3,Titicaca,Rainfall,0.5949,-0.4334,-1.0283,-0.7058
+PE_47251282,3,Titicaca,Temperature & energy,0.5949,0.0932,-0.5017,-0.162
+PE_47251282,3,Titicaca,Climate attributes,0.5949,0.6139,0.019,0.4807
+PE_47251282,3,Titicaca,Topography,0.5949,0.854,0.2591,0.3224
+PE_47251282,3,Titicaca,Land cover,0.5949,0.6935,0.0986,0.0253
+PE_47251282,3,Titicaca,Geology,0.5949,0.6754,0.0805,0.0662
+PE_47251282,3,Titicaca,Reservoirs,0.5949,0.8941,0.2992,0.8443
+PE_47270400,1,Atlantic,Rainfall,0.5929,-0.2542,-0.8471,-0.3195
+PE_47270400,1,Atlantic,Temperature & energy,0.5929,-0.0144,-0.6074,-0.1007
+PE_47270400,1,Atlantic,Climate attributes,0.5929,-0.7402,-1.3331,-0.6608
+PE_47270400,1,Atlantic,Topography,0.5929,0.4469,-0.146,-0.2363
+PE_47270400,1,Atlantic,Land cover,0.5929,0.4785,-0.1144,-0.2437
+PE_47270400,1,Atlantic,Geology,0.5929,0.4539,-0.1391,-0.1323
+PE_47270400,1,Atlantic,Reservoirs,0.5929,0.5929,0.0,0.0
+PE_472935F2,4,Atlantic,Rainfall,0.4957,0.4029,-0.0929,
+PE_472935F2,4,Atlantic,Temperature & energy,0.4957,0.5402,0.0444,
+PE_472935F2,4,Atlantic,Climate attributes,0.4957,0.4636,-0.0322,
+PE_472935F2,4,Atlantic,Topography,0.4957,0.6387,0.143,
+PE_472935F2,4,Atlantic,Land cover,0.4957,0.4873,-0.0084,
+PE_472935F2,4,Atlantic,Geology,0.4957,0.2971,-0.1986,
+PE_472935F2,4,Atlantic,Reservoirs,0.4957,0.5036,0.0079,
+PE_472A571A,2,Atlantic,Rainfall,0.4953,0.3632,-0.1321,
+PE_472A571A,2,Atlantic,Temperature & energy,0.4953,0.1939,-0.3014,
+PE_472A571A,2,Atlantic,Climate attributes,0.4953,0.3663,-0.129,
+PE_472A571A,2,Atlantic,Topography,0.4953,0.5,0.0047,
+PE_472A571A,2,Atlantic,Land cover,0.4953,0.5052,0.0099,
+PE_472A571A,2,Atlantic,Geology,0.4953,0.2707,-0.2246,
+PE_472A571A,2,Atlantic,Reservoirs,0.4953,0.4855,-0.0098,
+PE_472A6280,4,Atlantic,Rainfall,0.7407,-0.2974,-1.0381,-0.4101
+PE_472A6280,4,Atlantic,Temperature & energy,0.7407,-0.3084,-1.0491,-0.3614
+PE_472A6280,4,Atlantic,Climate attributes,0.7407,0.721,-0.0197,0.0564
+PE_472A6280,4,Atlantic,Topography,0.7407,0.8097,0.069,0.1959
+PE_472A6280,4,Atlantic,Land cover,0.7407,0.2336,-0.5071,-0.3165
+PE_472A6280,4,Atlantic,Geology,0.7407,0.7221,-0.0186,-0.0411
+PE_472A6280,4,Atlantic,Reservoirs,0.7407,0.7701,0.0294,0.261
+PE_472A9204,4,Atlantic,Rainfall,0.6172,0.3065,-0.3107,
+PE_472A9204,4,Atlantic,Temperature & energy,0.6172,-0.1844,-0.8016,
+PE_472A9204,4,Atlantic,Climate attributes,0.6172,0.1676,-0.4496,
+PE_472A9204,4,Atlantic,Topography,0.6172,0.3204,-0.2968,
+PE_472A9204,4,Atlantic,Land cover,0.6172,0.5544,-0.0628,
+PE_472A9204,4,Atlantic,Geology,0.6172,0.5527,-0.0645,
+PE_472A9204,4,Atlantic,Reservoirs,0.6172,0.6172,0.0,
+PE_472AE494,2,Atlantic,Rainfall,0.3241,0.2279,-0.0962,
+PE_472AE494,2,Atlantic,Temperature & energy,0.3241,0.3061,-0.018,
+PE_472AE494,2,Atlantic,Climate attributes,0.3241,-0.5742,-0.8983,
+PE_472AE494,2,Atlantic,Topography,0.3241,0.1594,-0.1647,
+PE_472AE494,2,Atlantic,Land cover,0.3241,0.3058,-0.0183,
+PE_472AE494,2,Atlantic,Geology,0.3241,0.0981,-0.226,
+PE_472AE494,2,Atlantic,Reservoirs,0.3241,0.3928,0.0687,
+PE_472B2370,3,Atlantic,Rainfall,-8.4987,-7.774,0.7247,
+PE_472B2370,3,Atlantic,Temperature & energy,-8.4987,-8.1081,0.3906,
+PE_472B2370,3,Atlantic,Climate attributes,-8.4987,-11.9203,-3.4217,
+PE_472B2370,3,Atlantic,Topography,-8.4987,-9.4503,-0.9516,
+PE_472B2370,3,Atlantic,Land cover,-8.4987,-8.3765,0.1221,
+PE_472B2370,3,Atlantic,Geology,-8.4987,-6.7362,1.7625,
+PE_472B2370,3,Atlantic,Reservoirs,-8.4987,-6.5156,1.9831,
+PE_472B3006,0,Atlantic,Rainfall,0.6912,0.3304,-0.3608,
+PE_472B3006,0,Atlantic,Temperature & energy,0.6912,0.3973,-0.2939,
+PE_472B3006,0,Atlantic,Climate attributes,0.6912,-0.0159,-0.7071,
+PE_472B3006,0,Atlantic,Topography,0.6912,0.5913,-0.0999,
+PE_472B3006,0,Atlantic,Land cover,0.6912,0.3907,-0.3005,
+PE_472B3006,0,Atlantic,Geology,0.6912,0.6911,-0.0001,
+PE_472B3006,0,Atlantic,Reservoirs,0.6912,0.8528,0.1616,
+PE_472B607A,0,Atlantic,Rainfall,0.787,0.3024,-0.4846,
+PE_472B607A,0,Atlantic,Temperature & energy,0.787,0.5875,-0.1995,
+PE_472B607A,0,Atlantic,Climate attributes,0.787,0.5651,-0.2218,
+PE_472B607A,0,Atlantic,Topography,0.787,0.4447,-0.3423,
+PE_472B607A,0,Atlantic,Land cover,0.787,0.7959,0.009,
+PE_472B607A,0,Atlantic,Geology,0.787,0.7523,-0.0347,
+PE_472B607A,0,Atlantic,Reservoirs,0.787,0.5331,-0.2538,
+PE_472B90FE,3,Pacific,Rainfall,0.5371,-0.0817,-0.6188,
+PE_472B90FE,3,Pacific,Temperature & energy,0.5371,0.2933,-0.2438,
+PE_472B90FE,3,Pacific,Climate attributes,0.5371,-3.2856,-3.8227,
+PE_472B90FE,3,Pacific,Topography,0.5371,0.2383,-0.2989,
+PE_472B90FE,3,Pacific,Land cover,0.5371,0.6007,0.0636,
+PE_472B90FE,3,Pacific,Geology,0.5371,0.5355,-0.0016,
+PE_472B90FE,3,Pacific,Reservoirs,0.5371,0.4421,-0.095,
+PE_472C44A2,2,Atlantic,Rainfall,0.7578,-0.3549,-1.1127,-0.9036
+PE_472C44A2,2,Atlantic,Temperature & energy,0.7578,0.5194,-0.2384,-0.0591
+PE_472C44A2,2,Atlantic,Climate attributes,0.7578,0.2767,-0.4811,0.2966
+PE_472C44A2,2,Atlantic,Topography,0.7578,0.7087,-0.0491,-0.263
+PE_472C44A2,2,Atlantic,Land cover,0.7578,0.6478,-0.1101,0.0858
+PE_472C44A2,2,Atlantic,Geology,0.7578,0.2762,-0.4817,0.4374
+PE_472C44A2,2,Atlantic,Reservoirs,0.7578,0.558,-0.1998,0.1303
+PE_472D1624,1,Atlantic,Rainfall,0.8353,0.2678,-0.5675,
+PE_472D1624,1,Atlantic,Temperature & energy,0.8353,0.4157,-0.4195,
+PE_472D1624,1,Atlantic,Climate attributes,0.8353,0.3068,-0.5285,
+PE_472D1624,1,Atlantic,Topography,0.8353,0.6283,-0.2069,
+PE_472D1624,1,Atlantic,Land cover,0.8353,0.668,-0.1673,
+PE_472D1624,1,Atlantic,Geology,0.8353,0.7934,-0.0419,
+PE_472D1624,1,Atlantic,Reservoirs,0.8353,0.3812,-0.4541,
+PE_472DA5AA,1,Atlantic,Rainfall,0.6063,0.4644,-0.142,
+PE_472DA5AA,1,Atlantic,Temperature & energy,0.6063,0.066,-0.5403,
+PE_472DA5AA,1,Atlantic,Climate attributes,0.6063,0.7048,0.0984,
+PE_472DA5AA,1,Atlantic,Topography,0.6063,0.6951,0.0887,
+PE_472DA5AA,1,Atlantic,Land cover,0.6063,0.7136,0.1072,
+PE_472DA5AA,1,Atlantic,Geology,0.6063,0.6717,0.0654,
+PE_472DA5AA,1,Atlantic,Reservoirs,0.6063,0.5344,-0.0719,
+PE_472E5220,4,Pacific,Rainfall,0.0847,-0.03,-0.1147,
+PE_472E5220,4,Pacific,Temperature & energy,0.0847,0.1977,0.113,
+PE_472E5220,4,Pacific,Climate attributes,0.0847,0.0654,-0.0193,
+PE_472E5220,4,Pacific,Topography,0.0847,0.2274,0.1427,
+PE_472E5220,4,Pacific,Land cover,0.0847,0.0896,0.005,
+PE_472E5220,4,Pacific,Geology,0.0847,0.2538,0.1692,
+PE_472E5220,4,Pacific,Reservoirs,0.0847,0.0847,0.0,
+PE_472E74CC,4,Pacific,Rainfall,-0.2417,-0.44,-0.1983,
+PE_472E74CC,4,Pacific,Temperature & energy,-0.2417,-0.2734,-0.0317,
+PE_472E74CC,4,Pacific,Climate attributes,-0.2417,-0.1361,0.1056,
+PE_472E74CC,4,Pacific,Topography,-0.2417,-0.1939,0.0478,
+PE_472E74CC,4,Pacific,Land cover,-0.2417,-0.1851,0.0565,
+PE_472E74CC,4,Pacific,Geology,-0.2417,0.0284,0.27,
+PE_472E74CC,4,Pacific,Reservoirs,-0.2417,-0.2869,-0.0452,
+PE_472ED434,2,Pacific,Rainfall,-0.1556,-0.52,-0.3644,-0.8748
+PE_472ED434,2,Pacific,Temperature & energy,-0.1556,-0.4934,-0.3378,-0.931
+PE_472ED434,2,Pacific,Climate attributes,-0.1556,0.35,0.5056,0.2786
+PE_472ED434,2,Pacific,Topography,-0.1556,-0.0328,0.1228,0.4015
+PE_472ED434,2,Pacific,Land cover,-0.1556,-0.3582,-0.2026,-0.7313
+PE_472ED434,2,Pacific,Geology,-0.1556,0.0122,0.1678,0.4375
+PE_472ED434,2,Pacific,Reservoirs,-0.1556,-0.1556,0.0,0.0
+PE_47E01126,1,Pacific,Rainfall,0.7565,-0.0332,-0.7897,
+PE_47E01126,1,Pacific,Temperature & energy,0.7565,0.4897,-0.2669,
+PE_47E01126,1,Pacific,Climate attributes,0.7565,0.3736,-0.3829,
+PE_47E01126,1,Pacific,Topography,0.7565,0.7612,0.0046,
+PE_47E01126,1,Pacific,Land cover,0.7565,0.4302,-0.3263,
+PE_47E01126,1,Pacific,Geology,0.7565,0.7503,-0.0063,
+PE_47E01126,1,Pacific,Reservoirs,0.7565,0.7084,-0.0481,
+PE_47E024BC,1,Pacific,Rainfall,0.7458,0.109,-0.6368,
+PE_47E024BC,1,Pacific,Temperature & energy,0.7458,0.5537,-0.1921,
+PE_47E024BC,1,Pacific,Climate attributes,0.7458,0.7185,-0.0273,
+PE_47E024BC,1,Pacific,Topography,0.7458,0.7629,0.0171,
+PE_47E024BC,1,Pacific,Land cover,0.7458,0.7122,-0.0335,
+PE_47E024BC,1,Pacific,Geology,0.7458,0.7428,-0.003,
+PE_47E024BC,1,Pacific,Reservoirs,0.7458,0.5568,-0.189,
+PE_47E074C0,2,Pacific,Rainfall,0.1064,-0.1857,-0.2922,
+PE_47E074C0,2,Pacific,Temperature & energy,0.1064,0.0857,-0.0208,
+PE_47E074C0,2,Pacific,Climate attributes,0.1064,0.1059,-0.0006,
+PE_47E074C0,2,Pacific,Topography,0.1064,0.2155,0.1091,
+PE_47E074C0,2,Pacific,Land cover,0.1064,0.2338,0.1274,
+PE_47E074C0,2,Pacific,Geology,0.1064,-0.0269,-0.1333,
+PE_47E074C0,2,Pacific,Reservoirs,0.1064,0.1064,0.0,
+PE_47E08444,2,Pacific,Rainfall,0.7313,0.1768,-0.5545,
+PE_47E08444,2,Pacific,Temperature & energy,0.7313,0.5327,-0.1986,
+PE_47E08444,2,Pacific,Climate attributes,0.7313,0.4848,-0.2465,
+PE_47E08444,2,Pacific,Topography,0.7313,0.6704,-0.061,
+PE_47E08444,2,Pacific,Land cover,0.7313,0.6157,-0.1157,
+PE_47E08444,2,Pacific,Geology,0.7313,0.5228,-0.2085,
+PE_47E08444,2,Pacific,Reservoirs,0.7313,0.733,0.0017,
+PE_47E0A2A8,4,Pacific,Rainfall,-0.2753,-0.4078,-0.1325,0.6175
+PE_47E0A2A8,4,Pacific,Temperature & energy,-0.2753,-0.4063,-0.131,-0.4147
+PE_47E0A2A8,4,Pacific,Climate attributes,-0.2753,-0.1519,0.1234,3.5778
+PE_47E0A2A8,4,Pacific,Topography,-0.2753,-0.0069,0.2684,4.3947
+PE_47E0A2A8,4,Pacific,Land cover,-0.2753,-0.2735,0.0018,0.0644
+PE_47E0A2A8,4,Pacific,Geology,-0.2753,-0.0015,0.2738,3.9247
+PE_47E0A2A8,4,Pacific,Reservoirs,-0.2753,-0.2884,-0.0131,0.074
+PE_47E0C74E,3,Pacific,Rainfall,-0.3819,-0.9908,-0.6089,
+PE_47E0C74E,3,Pacific,Temperature & energy,-0.3819,-0.4786,-0.0968,
+PE_47E0C74E,3,Pacific,Climate attributes,-0.3819,0.4355,0.8174,
+PE_47E0C74E,3,Pacific,Topography,-0.3819,-0.8271,-0.4452,
+PE_47E0C74E,3,Pacific,Land cover,-0.3819,-1.3888,-1.007,
+PE_47E0C74E,3,Pacific,Geology,-0.3819,0.0832,0.4651,
+PE_47E0C74E,3,Pacific,Reservoirs,-0.3819,0.1489,0.5308,
+PE_47E0D438,3,Pacific,Rainfall,0.4472,-0.4818,-0.929,
+PE_47E0D438,3,Pacific,Temperature & energy,0.4472,0.2583,-0.1889,
+PE_47E0D438,3,Pacific,Climate attributes,0.4472,0.1248,-0.3224,
+PE_47E0D438,3,Pacific,Topography,0.4472,0.617,0.1698,
+PE_47E0D438,3,Pacific,Land cover,0.4472,0.5708,0.1237,
+PE_47E0D438,3,Pacific,Geology,0.4472,0.4343,-0.0129,
+PE_47E0D438,3,Pacific,Reservoirs,0.4472,0.3814,-0.0658,
+PE_47E13530,1,Pacific,Rainfall,0.1037,0.0179,-0.0858,
+PE_47E13530,1,Pacific,Temperature & energy,0.1037,0.0918,-0.0118,
+PE_47E13530,1,Pacific,Climate attributes,0.1037,-0.179,-0.2826,
+PE_47E13530,1,Pacific,Topography,0.1037,-0.1467,-0.2503,
+PE_47E13530,1,Pacific,Land cover,0.1037,0.0844,-0.0192,
+PE_47E13530,1,Pacific,Geology,0.1037,0.0329,-0.0708,
+PE_47E13530,1,Pacific,Reservoirs,0.1037,0.1037,0.0,
+PE_47E143A0,4,Pacific,Rainfall,0.4577,0.0927,-0.365,
+PE_47E143A0,4,Pacific,Temperature & energy,0.4577,-0.2611,-0.7188,
+PE_47E143A0,4,Pacific,Climate attributes,0.4577,0.5605,0.1029,
+PE_47E143A0,4,Pacific,Topography,0.4577,0.3327,-0.125,
+PE_47E143A0,4,Pacific,Land cover,0.4577,0.3724,-0.0853,
+PE_47E143A0,4,Pacific,Geology,0.4577,0.228,-0.2297,
+PE_47E143A0,4,Pacific,Reservoirs,0.4577,0.4577,0.0,
+PE_47E150D6,0,Pacific,Rainfall,0.5777,0.13,-0.4478,
+PE_47E150D6,0,Pacific,Temperature & energy,0.5777,-0.1667,-0.7445,
+PE_47E150D6,0,Pacific,Climate attributes,0.5777,-0.7485,-1.3263,
+PE_47E150D6,0,Pacific,Topography,0.5777,0.1853,-0.3925,
+PE_47E150D6,0,Pacific,Land cover,0.5777,0.3187,-0.2591,
+PE_47E150D6,0,Pacific,Geology,0.5777,0.308,-0.2698,
+PE_47E150D6,0,Pacific,Reservoirs,0.5777,0.1587,-0.419,
+PE_47E1654C,4,Pacific,Rainfall,0.2313,0.0023,-0.229,
+PE_47E1654C,4,Pacific,Temperature & energy,0.2313,0.2372,0.0059,
+PE_47E1654C,4,Pacific,Climate attributes,0.2313,0.2962,0.0649,
+PE_47E1654C,4,Pacific,Topography,0.2313,-0.0157,-0.2469,
+PE_47E1654C,4,Pacific,Land cover,0.2313,0.0757,-0.1556,
+PE_47E1654C,4,Pacific,Geology,0.2313,0.333,0.1017,
+PE_47E1654C,4,Pacific,Reservoirs,0.2313,0.1519,-0.0794,
+PE_47E186BE,4,Pacific,Rainfall,0.4471,0.0337,-0.4134,-0.7911
+PE_47E186BE,4,Pacific,Temperature & energy,0.4471,-0.1806,-0.6277,-0.8017
+PE_47E186BE,4,Pacific,Climate attributes,0.4471,-0.0711,-0.5182,0.6839
+PE_47E186BE,4,Pacific,Topography,0.4471,0.2912,-0.1559,0.2208
+PE_47E186BE,4,Pacific,Land cover,0.4471,0.1161,-0.331,-0.4113
+PE_47E186BE,4,Pacific,Geology,0.4471,0.4394,-0.0077,0.2351
+PE_47E186BE,4,Pacific,Reservoirs,0.4471,0.3564,-0.0907,0.3215
+PE_47E195C8,4,Pacific,Rainfall,-0.7078,-0.5339,0.1739,-0.1856
+PE_47E195C8,4,Pacific,Temperature & energy,-0.7078,-0.4326,0.2751,-0.5769
+PE_47E195C8,4,Pacific,Climate attributes,-0.7078,0.3415,1.0492,-0.6162
+PE_47E195C8,4,Pacific,Topography,-0.7078,0.2587,0.9665,-0.4367
+PE_47E195C8,4,Pacific,Land cover,-0.7078,-0.4521,0.2556,0.6265
+PE_47E195C8,4,Pacific,Geology,-0.7078,0.3223,1.03,-0.2187
+PE_47E195C8,4,Pacific,Reservoirs,-0.7078,-0.7078,0.0,0.0
+PE_47E1A052,0,Pacific,Rainfall,0.3434,-0.0784,-0.4218,-0.8132
+PE_47E1A052,0,Pacific,Temperature & energy,0.3434,-0.0391,-0.3826,-0.625
+PE_47E1A052,0,Pacific,Climate attributes,0.3434,-0.0471,-0.3905,3.6245
+PE_47E1A052,0,Pacific,Topography,0.3434,0.4639,0.1205,-0.1486
+PE_47E1A052,0,Pacific,Land cover,0.3434,0.3925,0.0491,0.0928
+PE_47E1A052,0,Pacific,Geology,0.3434,0.4429,0.0994,0.1154
+PE_47E1A052,0,Pacific,Reservoirs,0.3434,0.2133,-0.1301,-0.4243
+PE_47E1C5B4,2,Pacific,Rainfall,0.4392,0.2878,-0.1514,
+PE_47E1C5B4,2,Pacific,Temperature & energy,0.4392,0.4189,-0.0203,
+PE_47E1C5B4,2,Pacific,Climate attributes,0.4392,0.4861,0.0469,
+PE_47E1C5B4,2,Pacific,Topography,0.4392,0.45,0.0108,
+PE_47E1C5B4,2,Pacific,Land cover,0.4392,0.4472,0.008,
+PE_47E1C5B4,2,Pacific,Geology,0.4392,0.1996,-0.2396,
+PE_47E1C5B4,2,Pacific,Reservoirs,0.4392,0.4392,0.0,
+PE_47E1E358,2,Pacific,Rainfall,0.5078,-0.1374,-0.6452,
+PE_47E1E358,2,Pacific,Temperature & energy,0.5078,0.2362,-0.2716,
+PE_47E1E358,2,Pacific,Climate attributes,0.5078,0.2962,-0.2116,
+PE_47E1E358,2,Pacific,Topography,0.5078,0.5172,0.0094,
+PE_47E1E358,2,Pacific,Land cover,0.5078,0.5997,0.092,
+PE_47E1E358,2,Pacific,Geology,0.5078,0.7051,0.1973,
+PE_47E1E358,2,Pacific,Reservoirs,0.5078,0.5078,0.0,
+PE_47E1F02E,0,Atlantic,Rainfall,0.4701,-0.113,-0.583,
+PE_47E1F02E,0,Atlantic,Temperature & energy,0.4701,0.1849,-0.2851,
+PE_47E1F02E,0,Atlantic,Climate attributes,0.4701,0.3715,-0.0985,
+PE_47E1F02E,0,Atlantic,Topography,0.4701,0.0707,-0.3993,
+PE_47E1F02E,0,Atlantic,Land cover,0.4701,0.4485,-0.0216,
+PE_47E1F02E,0,Atlantic,Geology,0.4701,0.5306,0.0605,
+PE_47E1F02E,0,Atlantic,Reservoirs,0.4701,0.442,-0.028,
+PE_47E207A4,2,Pacific,Rainfall,0.5891,0.075,-0.5141,
+PE_47E207A4,2,Pacific,Temperature & energy,0.5891,0.4094,-0.1797,
+PE_47E207A4,2,Pacific,Climate attributes,0.5891,0.3783,-0.2108,
+PE_47E207A4,2,Pacific,Topography,0.5891,0.2939,-0.2952,
+PE_47E207A4,2,Pacific,Land cover,0.5891,0.4553,-0.1338,
+PE_47E207A4,2,Pacific,Geology,0.5891,0.3406,-0.2485,
+PE_47E207A4,2,Pacific,Reservoirs,0.5891,0.5418,-0.0473,
+PE_47E214D2,3,Pacific,Rainfall,0.6969,0.5912,-0.1057,0.3416
+PE_47E214D2,3,Pacific,Temperature & energy,0.6969,0.4246,-0.2723,-0.0727
+PE_47E214D2,3,Pacific,Climate attributes,0.6969,-2.4667,-3.1636,1.5546
+PE_47E214D2,3,Pacific,Topography,0.6969,0.7366,0.0397,0.1412
+PE_47E214D2,3,Pacific,Land cover,0.6969,0.5496,-0.1473,0.034
+PE_47E214D2,3,Pacific,Geology,0.6969,0.0718,-0.6251,-0.4497
+PE_47E214D2,3,Pacific,Reservoirs,0.6969,0.79,0.0931,0.3287
+PE_47E257D8,3,Pacific,Rainfall,0.3451,-0.2512,-0.5963,
+PE_47E257D8,3,Pacific,Temperature & energy,0.3451,0.1834,-0.1616,
+PE_47E257D8,3,Pacific,Climate attributes,0.3451,0.7915,0.4464,
+PE_47E257D8,3,Pacific,Topography,0.3451,0.2132,-0.1318,
+PE_47E257D8,3,Pacific,Land cover,0.3451,0.271,-0.0741,
+PE_47E257D8,3,Pacific,Geology,0.3451,0.578,0.2329,
+PE_47E257D8,3,Pacific,Reservoirs,0.3451,0.3499,0.0048,
+PE_47E2E456,1,Atlantic,Rainfall,0.6406,-0.0151,-0.6557,-0.249
+PE_47E2E456,1,Atlantic,Temperature & energy,0.6406,0.4877,-0.1529,-0.0137
+PE_47E2E456,1,Atlantic,Climate attributes,0.6406,0.3749,-0.2657,1.2009
+PE_47E2E456,1,Atlantic,Topography,0.6406,0.6708,0.0301,0.1229
+PE_47E2E456,1,Atlantic,Land cover,0.6406,0.6235,-0.0171,-0.0548
+PE_47E2E456,1,Atlantic,Geology,0.6406,0.7455,0.1048,0.1768
+PE_47E2E456,1,Atlantic,Reservoirs,0.6406,0.5314,-0.1092,-0.1579
+PE_47E9177A,3,Pacific,Rainfall,0.0201,-0.1449,-0.1649,-0.0474
+PE_47E9177A,3,Pacific,Temperature & energy,0.0201,0.0495,0.0294,0.0907
+PE_47E9177A,3,Pacific,Climate attributes,0.0201,0.4612,0.4412,-0.5284
+PE_47E9177A,3,Pacific,Topography,0.0201,-1.3016,-1.3217,0.3192
+PE_47E9177A,3,Pacific,Land cover,0.0201,-0.696,-0.716,0.5648
+PE_47E9177A,3,Pacific,Geology,0.0201,0.3317,0.3116,-0.0795
+PE_47E9177A,3,Pacific,Reservoirs,0.0201,0.4499,0.4298,-0.1734
+PE_47E9F488,3,Pacific,Rainfall,0.5925,-0.1719,-0.7644,-0.3556
+PE_47E9F488,3,Pacific,Temperature & energy,0.5925,0.2856,-0.307,-0.0584
+PE_47E9F488,3,Pacific,Climate attributes,0.5925,0.5928,0.0003,0.1019
+PE_47E9F488,3,Pacific,Topography,0.5925,0.0208,-0.5717,-0.0763
+PE_47E9F488,3,Pacific,Land cover,0.5925,0.5592,-0.0333,0.1354
+PE_47E9F488,3,Pacific,Geology,0.5925,0.2965,-0.2961,0.1815
+PE_47E9F488,3,Pacific,Reservoirs,0.5925,0.5202,-0.0723,-0.1205
+PE_4994910001,4,Atlantic,Rainfall,0.4825,0.4701,-0.0124,0.125
+PE_4994910001,4,Atlantic,Temperature & energy,0.4825,0.4377,-0.0449,-0.0596
+PE_4994910001,4,Atlantic,Climate attributes,0.4825,0.5407,0.0582,-0.0257
+PE_4994910001,4,Atlantic,Topography,0.4825,0.4651,-0.0174,-0.0098
+PE_4994910001,4,Atlantic,Land cover,0.4825,0.2082,-0.2743,-0.2978
+PE_4994910001,4,Atlantic,Geology,0.4825,0.4117,-0.0709,-0.1088
+PE_4994910001,4,Atlantic,Reservoirs,0.4825,0.6939,0.2114,0.6419

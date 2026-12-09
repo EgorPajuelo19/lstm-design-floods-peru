@@ -1,0 +1,5 @@
+target,target_label,n_basins,cv_R2_spatial_folds,KGE_clipped_to_minus1
+KGE_base,"Daily KGE, base LSTM",95,0.0823,True
+KGE_E2median,"Daily KGE, E2 median",95,-0.1001,True
+logQ100ratio_base,"log(Q100 mod/obs), base",45,-0.1762,False
+logQ100ratio_E2median,"log(Q100 mod/obs), E2 median",45,-0.0006,False

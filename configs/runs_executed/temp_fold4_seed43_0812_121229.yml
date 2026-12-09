@@ -1,0 +1,91 @@
+batch_size: 256
+clip_gradient_norm: 1
+clip_targets_to_zero:
+- flow_obs
+commit_hash:
+data_dir: data\processed\nh
+dataset: generic
+device: cuda:0
+dynamic_inputs:
+- prec_pisco
+- tmin
+- tmax
+- pet_pt
+- srad
+- vprp
+epochs: 30
+experiment_name: temp_fold4_seed43
+head: regression
+hidden_size: 256
+img_log_dir: runs\temp_fold4_seed43_0812_121229\img_log
+initial_forget_bias: 3
+learning_rate:
+  0: 0.001
+  10: 0.0005
+  25: 0.0001
+log_interval: 5
+log_n_figures: 0
+log_tensorboard: true
+loss: NSE
+metrics:
+- NSE
+- KGE
+- Alpha-NSE
+- Beta-NSE
+- FHV
+- FLV
+- Peak-Timing
+model: cudalstm
+num_workers: 0
+number_of_basins: 78
+optimizer: Adam
+output_activation: linear
+output_dropout: 0.4
+package_version: 1.13.0
+predict_last_n: 1
+run_dir: runs\temp_fold4_seed43_0812_121229
+save_validation_results: false
+save_weights_every: 5
+seed: 43
+seq_length: 365
+static_attributes:
+- p_mean
+- pet_mean
+- aridity
+- p_seasonality
+- high_prec_freq
+- high_prec_dur
+- low_prec_freq
+- low_prec_dur
+- log_area
+- elev_mean
+- slope_mean
+- forest_perc
+- agricul_perc
+- non_forest_perc
+- glacier_perc
+- water_body_perc
+- geol_porosity
+- geol_permeability
+- carbonate_rocks_perc
+- log_reservoir_n
+target_noise_std:
+target_variables:
+- flow_obs
+test_basin_file: configs\folds\fold_4_test.txt
+test_end_date: 31/12/2025
+test_start_date: 01/01/1982
+train_basin_file: configs\folds\fold_4_train.txt
+train_dir: runs\temp_fold4_seed43_0812_121229\train_data
+train_end_date:
+- 31/08/2016
+- 31/08/2022
+- 31/12/2025
+train_start_date:
+- 01/01/1982
+- 01/09/2017
+- 01/09/2023
+validate_every:
+validation_basin_file: configs\folds\fold_4_train.txt
+validation_end_date: 31/12/2025
+validation_start_date: 01/01/1982
